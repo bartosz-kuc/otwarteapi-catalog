@@ -2982,6 +2982,75 @@
         ],
         "authLabel": "API key"
       }
+    },
+    {
+      "identifier": "urn:air:otwarteapi.pl:api:registr-dph-cz",
+      "displayName": "Registr DPH: czescy podatnicy VAT, rachunki bankowe i nierzetelni płatnicy",
+      "type": "application/soap+xml",
+      "jurisdiction": "CZ",
+      "url": "https://adisspr.mfcr.cz/pmd/dokumentace/webove-sluzby-spolehlivost-platcu",
+      "description": "Usługa czeskiej administracji skarbowej: po numerze DIČ zwraca opublikowane rachunki bankowe podatnika VAT i informację, czy jest nierzetelnym płatnikiem (nespolehlivý plátce). SOAP/XML, do 100 numerów w zapytaniu. Bez klucza.",
+      "tags": [
+        "firmy",
+        "podatki",
+        "rejestr-publiczny",
+        "bezplatne",
+        "bez-klucza",
+        "soap"
+      ],
+      "representativeQueries": [
+        "sprawdź rachunek bankowy czeskiego podatnika VAT po DIČ",
+        "czy czeska firma jest nierzetelnym płatnikiem VAT"
+      ],
+      "metadata": {
+        "auth": "brak",
+        "format": "SOAP/XML",
+        "instytucja": "Finanční správa (Czechy)"
+      },
+      "updatedAt": "2026-12-03",
+      "en": {
+        "displayName": "Registr DPH: Czech VAT payers, bank accounts and unreliable payers",
+        "description": "Czech tax administration service: for a DIČ number it returns the VAT payer's published bank accounts and whether the payer is marked as unreliable (nespolehlivý plátce). SOAP/XML, up to 100 numbers per request. No key required.",
+        "representativeQueries": [
+          "check a Czech VAT payer's published bank accounts by DIČ",
+          "is a Czech company an unreliable VAT payer"
+        ]
+      }
+    },
+    {
+      "identifier": "urn:air:otwarteapi.pl:api:financna-sprava-sk",
+      "displayName": "Finančná správa: słowackie listy podatników VAT, dłużników i rachunków",
+      "type": "application/xml",
+      "jurisdiction": "SK",
+      "url": "https://www.financnasprava.sk/sk/elektronicke-sluzby/verejne-sluzby/zoznamy/exporty-z-online-informacnych",
+      "description": "Pliki XML słowackiej administracji skarbowej: podatnicy VAT, wykreśleni z VAT, dłużnicy podatkowi i indeks rzetelności podatkowej na licencji CC0, a lista rachunków bankowych na licencji CC BY-NC-ND (bez użytku komercyjnego). Bez klucza.",
+      "tags": [
+        "firmy",
+        "podatki",
+        "rejestr-publiczny",
+        "otwarte-dane",
+        "dane-masowe",
+        "bezplatne",
+        "bez-klucza"
+      ],
+      "representativeQueries": [
+        "pobierz listę słowackich podatników VAT",
+        "sprawdź, czy słowacka firma jest dłużnikiem podatkowym"
+      ],
+      "metadata": {
+        "auth": "brak",
+        "format": "XML (ZIP)",
+        "instytucja": "Finančná správa SR (Słowacja)"
+      },
+      "updatedAt": "2026-12-03",
+      "en": {
+        "displayName": "Finančná správa: Slovak lists of VAT payers, tax debtors and bank accounts",
+        "description": "XML files of the Slovak tax administration: VAT payers, removed VAT payers, tax debtors and the tax reliability index under CC0, and the list of bank accounts under CC BY-NC-ND (no commercial use). No key required.",
+        "representativeQueries": [
+          "download the list of Slovak VAT payers",
+          "check whether a Slovak company is a tax debtor"
+        ]
+      }
     }
   ]
 }
