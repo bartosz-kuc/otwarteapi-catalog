@@ -1,13 +1,13 @@
 # otwarteapi-catalog
 
-Publiczne dane katalogu stojące za [otwarteAPI.pl](https://otwarteapi.pl) —
+Publiczne dane katalogu stojące za [otwarteAPI.pl](https://otwarteapi.pl),
 katalogu publicznych API rządowych z całego świata (Polska, Unia Europejska
-i kraje z 5 kontynentów — 40 jurysdykcji), opisanych tak by mogły być
+i kraje z 5 kontynentów: 40 jurysdykcji), opisanych tak by mogły być
 odkrywane i wywoływane przez agentów AI oraz ludzi.
 
 ## Co to jest
 
-`ai-catalog.json` w formacie **ARD (Agent Resource Directory)** — jeden
+`ai-catalog.json` w formacie **ARD (Agent Resource Directory)**: jeden
 maszynowo czytelny plik opisujący każde API: nazwę, opis, endpoint,
 wymagany klucz/autoryzację, jurysdykcję (kod kraju, `EU` lub `INT`), tagi i
 przykładowe zapytania. Ten sam plik serwuje sama strona pod
@@ -24,7 +24,7 @@ prywatny projekt non-profit. Kontakt: info@otwarteapi.pl. Więcej na
 To repozytorium to **kopia** stanu produkcyjnego, aktualizowana ręcznie.
 Zaakceptowane PR-y i issue trafiają najpierw tutaj do przeglądu, a
 dopiero potem są ręcznie przenoszone do prywatnego repo, które faktycznie
-zasila stronę produkcyjną — nie ma automatycznej synchronizacji w żadną
+zasila stronę produkcyjną. Nie ma automatycznej synchronizacji w żadną
 stronę.
 
 ## Jak zgłosić nowe API lub poprawkę
@@ -47,6 +47,6 @@ stronę.
 
 ## Licencja
 
-MIT — patrz [LICENSE](LICENSE). Same dane API pozostają własnością i na
+MIT, patrz [LICENSE](LICENSE). Same dane API pozostają własnością i na
 licencji swoich pierwotnych źródeł (rządów/instytucji UE); ten plik tylko
 je katalogizuje i linkuje do oficjalnej dokumentacji.

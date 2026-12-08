@@ -12,7 +12,7 @@
   "entries": [
     {
       "identifier": "urn:air:otwarteapi.pl:api:wykaz-vat",
-      "displayName": "Wykaz VAT (Biała Lista) — Ministerstwo Finansów",
+      "displayName": "Wykaz VAT (Biała Lista), Ministerstwo Finansów",
       "type": "application/json",
       "jurisdiction": "PL",
       "url": "https://wykazpodatnikowvat.mf.gov.pl/api/",
@@ -35,7 +35,7 @@
       },
       "updatedAt": "2026-10-28",
       "en": {
-        "displayName": "VAT Register (Biała Lista) — Ministry of Finance",
+        "displayName": "VAT Register (Biała Lista), Ministry of Finance",
         "description": "Official REST API of Poland's Ministry of Finance to check VAT status (active/exempt/unregistered) and a business's bank accounts by tax ID (NIP). No key, no registration required.",
         "representativeQueries": [
           "is this tax ID an active VAT payer",
@@ -45,7 +45,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:krs",
-      "displayName": "Krajowy Rejestr Sądowy (KRS) — API Ministerstwa Sprawiedliwości",
+      "displayName": "Krajowy Rejestr Sądowy (KRS), API Ministerstwa Sprawiedliwości",
       "type": "application/json",
       "jurisdiction": "PL",
       "url": "https://prs.ms.gov.pl/krs/openApi",
@@ -67,7 +67,7 @@
       },
       "updatedAt": "2026-07-18",
       "en": {
-        "displayName": "National Court Register (KRS) — Ministry of Justice API",
+        "displayName": "National Court Register (KRS), Ministry of Justice API",
         "description": "Official API for retrieving current KRS extracts (legal form, PKD codes, share capital, address, representation) by KRS number. No key required.",
         "representativeQueries": [
           "get the KRS extract for a given number",
@@ -77,7 +77,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:vies",
-      "displayName": "VIES — weryfikacja unijnego numeru VAT (Komisja Europejska)",
+      "displayName": "VIES: weryfikacja unijnego numeru VAT (Komisja Europejska)",
       "type": "application/json",
       "jurisdiction": "EU",
       "url": "https://ec.europa.eu/taxation_customs/vies/",
@@ -99,7 +99,7 @@
       },
       "updatedAt": "2026-07-18",
       "en": {
-        "displayName": "VIES — EU VAT number validation (European Commission)",
+        "displayName": "VIES: EU VAT number validation (European Commission)",
         "description": "European Commission service to validate a counterparty's EU VAT number from any member state. No key required.",
         "representativeQueries": [
           "is this counterparty's EU VAT number valid in VIES"
@@ -108,7 +108,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:ceidg",
-      "displayName": "CEIDG — Hurtownia Danych (API v2)",
+      "displayName": "CEIDG: Hurtownia Danych (API v2)",
       "type": "application/json",
       "jurisdiction": "PL",
       "url": "https://dane.biznes.gov.pl/",
@@ -127,7 +127,7 @@
       },
       "updatedAt": "2026-07-18",
       "en": {
-        "displayName": "CEIDG — Data Warehouse (API v2)",
+        "displayName": "CEIDG: Data Warehouse (API v2)",
         "description": "Data on Polish sole proprietorships from CEIDG and Biznes.gov.pl. Requires free registration and a JWT key sent by email.",
         "representativeQueries": [
           "check if a sole proprietorship with this tax ID is active in CEIDG"
@@ -137,7 +137,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:gus-regon",
-      "displayName": "REGON — usługa BIR1.1 (GUS)",
+      "displayName": "REGON: usługa BIR1.1 (GUS)",
       "type": "application/soap+xml",
       "jurisdiction": "PL",
       "url": "https://api.stat.gov.pl/Home/RegonApi",
@@ -159,7 +159,7 @@
       },
       "updatedAt": "2026-07-18",
       "en": {
-        "displayName": "REGON — BIR1.1 service (GUS)",
+        "displayName": "REGON: BIR1.1 service (GUS)",
         "description": "SOAP web service of Poland's Central Statistical Office for retrieving REGON registry data. Requires a free key (USER_KEY) by email request.",
         "representativeQueries": [
           "get REGON registry data for a given tax ID"
@@ -169,7 +169,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:nbp-kursy",
-      "displayName": "Kursy walut i cen złota — API NBP",
+      "displayName": "Kursy walut i cen złota, API NBP",
       "type": "application/json",
       "jurisdiction": "PL",
       "url": "https://api.nbp.pl/",
@@ -191,7 +191,7 @@
       },
       "updatedAt": "2026-07-18",
       "en": {
-        "displayName": "Exchange rates and gold prices — NBP API",
+        "displayName": "Exchange rates and gold prices, NBP API",
         "description": "Public REST API of the National Bank of Poland with current and historical exchange rates (tables A/B/C) and gold prices. No key required.",
         "representativeQueries": [
           "what is today's EUR exchange rate",
@@ -201,7 +201,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:gus-bdl",
-      "displayName": "Bank Danych Lokalnych (BDL) — API GUS",
+      "displayName": "Bank Danych Lokalnych (BDL), API GUS",
       "type": "application/json",
       "jurisdiction": "PL",
       "url": "https://api.stat.gov.pl/Home/BdlApi",
@@ -222,7 +222,7 @@
       },
       "updatedAt": "2026-07-18",
       "en": {
-        "displayName": "Local Data Bank (BDL) — GUS API",
+        "displayName": "Local Data Bank (BDL), GUS API",
         "description": "Poland's largest statistical database (economy, society, environment) broken down by territory. REST, JSON/XML/JSONAPI. No key required, optional X-ClientId header for higher limits.",
         "representativeQueries": [
           "how many residents does a given municipality have per GUS",
@@ -233,11 +233,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:dane-gov-pl",
-      "displayName": "Otwarte Dane — api.dane.gov.pl",
+      "displayName": "Otwarte Dane: api.dane.gov.pl",
       "type": "application/json",
       "jurisdiction": "PL",
       "url": "https://api.dane.gov.pl/doc",
-      "description": "Centralny portal otwartych danych administracji publicznej — tysiące zbiorów danych z ministerstw i urzędów, jednolite REST API. Bez klucza.",
+      "description": "Centralny portal otwartych danych administracji publicznej: tysiące zbiorów danych z ministerstw i urzędów, jednolite REST API. Bez klucza.",
       "tags": [
         "otwarte-dane",
         "dane-statystyczne",
@@ -255,8 +255,8 @@
       },
       "updatedAt": "2026-07-18",
       "en": {
-        "displayName": "Open Data — api.dane.gov.pl",
-        "description": "Central open-data portal of Polish public administration — thousands of datasets from ministries and agencies, a unified REST API. No key required.",
+        "displayName": "Open Data: api.dane.gov.pl",
+        "description": "Central open-data portal of Polish public administration: thousands of datasets from ministries and agencies, a unified REST API. No key required.",
         "representativeQueries": [
           "find a dataset about air quality",
           "search open data from a given ministry"
@@ -297,7 +297,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:warszawa-otwarte-dane",
-      "displayName": "Otwarte dane po warszawsku — api.um.warszawa.pl",
+      "displayName": "Otwarte dane po warszawsku: api.um.warszawa.pl",
       "type": "application/json",
       "jurisdiction": "PL",
       "url": "https://api.um.warszawa.pl/",
@@ -318,7 +318,7 @@
       },
       "updatedAt": "2026-07-18",
       "en": {
-        "displayName": "Warsaw open data — api.um.warszawa.pl",
+        "displayName": "Warsaw open data: api.um.warszawa.pl",
         "description": "Real-time Warsaw city data: bus and tram positions, Park&Ride occupancy, city bike stations, air quality. Requires free registration and a key.",
         "representativeQueries": [
           "where's a free spot in a Park&Ride in Warsaw",
@@ -329,7 +329,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:e-zamowienia",
-      "displayName": "Platforma e-Zamówienia — API zamówień publicznych",
+      "displayName": "Platforma e-Zamówienia: API zamówień publicznych",
       "type": "application/json",
       "jurisdiction": "PL",
       "url": "https://ezamowienia.gov.pl/pl/integracja/",
@@ -350,7 +350,7 @@
       },
       "updatedAt": "2026-07-18",
       "en": {
-        "displayName": "e-Zamówienia Platform — public procurement API",
+        "displayName": "e-Zamówienia Platform: public procurement API",
         "description": "Official API of Poland's Public Procurement Office for retrieving tender notices and procurement plans. High barrier to entry: formal registration, OAuth2 Client Credentials, an integration test report is required.",
         "representativeQueries": [
           "find current public tenders in a given category"
@@ -360,7 +360,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:mcp:skanfirmy",
-      "displayName": "skanfirmy.pl — serwer MCP do weryfikacji firm",
+      "displayName": "skanfirmy.pl: serwer MCP do weryfikacji firm",
       "type": "application/mcp-server+json",
       "jurisdiction": "PL",
       "url": "https://skanfirmy.pl/mcp",
@@ -386,7 +386,7 @@
       },
       "updatedAt": "2026-08-03",
       "en": {
-        "displayName": "skanfirmy.pl — MCP server for company verification",
+        "displayName": "skanfirmy.pl: MCP server for company verification",
         "description": "Stateless MCP server (JSON-RPC 2.0 over Streamable HTTP) with 9 tools to verify Polish companies: VAT status, bulk lookup of up to 30 tax IDs in one call, REGON register (GUS, sole traders too), KRS data, White List bank account, tax micro-account, 2025 PKD codes, statutory/commercial interest, otwarteAPI catalog search. Combines data from the VAT Register (Ministry of Finance), KRS (Ministry of Justice) and GUS in one call. No key required. Also available as plain REST GET: skanfirmy.pl/nip/{number}, skanfirmy.pl/regon/{number} and skanfirmy.pl/vies/{country}/{number}.",
         "representativeQueries": [
           "check a counterparty's tax ID",
@@ -398,7 +398,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:ecb-sdw",
-      "displayName": "Europejski Bank Centralny — SDMX 2.1 RESTful (Statistical Data Warehouse)",
+      "displayName": "Europejski Bank Centralny: SDMX 2.1 RESTful (Statistical Data Warehouse)",
       "type": "application/json",
       "jurisdiction": "EU",
       "url": "https://data.ecb.europa.eu/help/api/overview",
@@ -421,7 +421,7 @@
       },
       "updatedAt": "2026-07-19",
       "en": {
-        "displayName": "European Central Bank — SDMX 2.1 RESTful (Statistical Data Warehouse)",
+        "displayName": "European Central Bank: SDMX 2.1 RESTful (Statistical Data Warehouse)",
         "description": "ECB statistical data: reference euro rates, interest rates, inflation, euro area monetary aggregates. SDMX 2.1 standard, results in XML/JSON/CSV. No key required.",
         "representativeQueries": [
           "what is the ECB's current reference interest rate",
@@ -431,7 +431,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:eurostat",
-      "displayName": "Eurostat — REST API statystyk Unii Europejskiej",
+      "displayName": "Eurostat: REST API statystyk Unii Europejskiej",
       "type": "application/json",
       "jurisdiction": "EU",
       "url": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-introduction",
@@ -453,7 +453,7 @@
       },
       "updatedAt": "2026-07-19",
       "en": {
-        "displayName": "Eurostat — REST API for EU statistics",
+        "displayName": "Eurostat: REST API for EU statistics",
         "description": "Official statistics for all EU countries (economy, demographics, labour market, environment) in a single SDMX-compliant REST API. No key required.",
         "representativeQueries": [
           "unemployment rate across EU countries",
@@ -463,7 +463,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:eur-lex",
-      "displayName": "EUR-Lex / CELLAR — akty prawne Unii Europejskiej",
+      "displayName": "EUR-Lex / CELLAR: akty prawne Unii Europejskiej",
       "type": "application/sparql-results+json",
       "jurisdiction": "EU",
       "url": "https://eur-lex.europa.eu/content/help/data-reuse/webservice.html",
@@ -486,7 +486,7 @@
       },
       "updatedAt": "2026-07-19",
       "en": {
-        "displayName": "EUR-Lex / CELLAR — EU legal acts",
+        "displayName": "EUR-Lex / CELLAR: EU legal acts",
         "description": "Full text and metadata of all EU legal acts (regulations, directives, CJEU rulings) as RDF data, available via SPARQL and REST. No key required, limit of 5 concurrent requests, 60s timeout.",
         "representativeQueries": [
           "find an EU directive by number",
@@ -496,11 +496,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:data-europa-eu",
-      "displayName": "data.europa.eu — europejski portal otwartych danych",
+      "displayName": "data.europa.eu: europejski portal otwartych danych",
       "type": "application/json",
       "jurisdiction": "EU",
       "url": "https://data.europa.eu/en/which-apis-are-available-and-where-can-i-find-information-about-them",
-      "description": "Centralny katalog otwartych danych ze wszystkich krajów UE i instytucji unijnych — setki tysięcy zbiorów danych. Search API (REST) i SPARQL nad pełnymi metadanymi RDF. Bez klucza.",
+      "description": "Centralny katalog otwartych danych ze wszystkich krajów UE i instytucji unijnych: setki tysięcy zbiorów danych. Search API (REST) i SPARQL nad pełnymi metadanymi RDF. Bez klucza.",
       "tags": [
         "otwarte-dane",
         "dane-statystyczne",
@@ -518,8 +518,8 @@
       },
       "updatedAt": "2026-07-19",
       "en": {
-        "displayName": "data.europa.eu — the European open data portal",
-        "description": "Central catalog of open data from all EU countries and institutions — hundreds of thousands of datasets. Search API (REST) and SPARQL over full RDF metadata. No key required.",
+        "displayName": "data.europa.eu: the European open data portal",
+        "description": "Central catalog of open data from all EU countries and institutions: hundreds of thousands of datasets. Search API (REST) and SPARQL over full RDF metadata. No key required.",
         "representativeQueries": [
           "find datasets about air quality across all EU countries",
           "search open data from a given EU institution"
@@ -528,11 +528,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:destatis-genesis",
-      "displayName": "GENESIS-Online — Statistisches Bundesamt (Niemcy)",
+      "displayName": "GENESIS-Online, Statistisches Bundesamt (Niemcy)",
       "type": "application/json",
       "jurisdiction": "DE",
       "url": "https://www.destatis.de/EN/Service/OpenData/api-webservice.html",
-      "description": "REST/JSON API niemieckiego Federalnego Urzędu Statystycznego (Destatis) do bazy GENESIS-Online — dane gospodarcze, demograficzne i społeczne Niemiec. Bez klucza, bez rejestracji.",
+      "description": "REST/JSON API niemieckiego Federalnego Urzędu Statystycznego (Destatis) do bazy GENESIS-Online: dane gospodarcze, demograficzne i społeczne Niemiec. Bez klucza, bez rejestracji.",
       "tags": [
         "dane-statystyczne",
         "otwarte-dane",
@@ -550,8 +550,8 @@
       },
       "updatedAt": "2026-07-18",
       "en": {
-        "displayName": "GENESIS-Online — Federal Statistical Office (Germany)",
-        "description": "REST/JSON API of Germany's Federal Statistical Office (Destatis) for the GENESIS-Online database — Germany's economic, demographic and social data. No key, no registration required.",
+        "displayName": "GENESIS-Online, Federal Statistical Office (Germany)",
+        "description": "REST/JSON API of Germany's Federal Statistical Office (Destatis) for the GENESIS-Online database: Germany's economic, demographic and social data. No key, no registration required.",
         "representativeQueries": [
           "Germany's population by federal state",
           "Germany's economic data from GENESIS-Online"
@@ -560,7 +560,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:insee-sirene",
-      "displayName": "API Sirene — INSEE (Francja)",
+      "displayName": "API Sirene, INSEE (Francja)",
       "type": "application/json",
       "jurisdiction": "FR",
       "url": "https://portail-api.insee.fr/catalog/api/2ba0e549-5587-3ef1-9082-99cd865de66f",
@@ -581,7 +581,7 @@
       },
       "updatedAt": "2026-07-18",
       "en": {
-        "displayName": "Sirene API — INSEE (France)",
+        "displayName": "Sirene API, INSEE (France)",
         "description": "Official API of France's business and establishment registry Sirene (SIREN/SIRET), run by INSEE. Free, requires account registration and OAuth2 authentication, limit 30 requests/min.",
         "representativeQueries": [
           "check a French company's data by SIREN number",
@@ -592,7 +592,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:ares",
-      "displayName": "ARES — Administrativní registr ekonomických subjektů (Czechy)",
+      "displayName": "ARES: Administrativní registr ekonomických subjektů (Czechy)",
       "type": "application/json",
       "jurisdiction": "CZ",
       "url": "https://ares.gov.cz/stranky/vyvojar-info",
@@ -614,7 +614,7 @@
       },
       "updatedAt": "2026-07-20",
       "en": {
-        "displayName": "ARES — Register of Economic Subjects (Czech Republic)",
+        "displayName": "ARES: Register of Economic Subjects (Czech Republic)",
         "description": "Official registry of Czech economic entities (Czech equivalent of REGON/CEIDG), run by the Czech Ministry of Finance. REST/JSON, data by IČO number (Czech equivalent of a business ID). No key required, open CORS.",
         "representativeQueries": [
           "check a Czech company's data by IČO number",
@@ -624,11 +624,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:cbs-statline",
-      "displayName": "CBS StatLine Open Data — urząd statystyczny Holandii",
+      "displayName": "CBS StatLine Open Data, urząd statystyczny Holandii",
       "type": "application/json",
       "jurisdiction": "NL",
       "url": "https://www.cbs.nl/en-gb/our-services/open-data",
-      "description": "OData REST API holenderskiego urzędu statystycznego (CBS) do bazy StatLine — dane gospodarcze, demograficzne i społeczne Holandii w tysiącach tabel. Bez klucza, otwarty CORS.",
+      "description": "OData REST API holenderskiego urzędu statystycznego (CBS) do bazy StatLine: dane gospodarcze, demograficzne i społeczne Holandii w tysiącach tabel. Bez klucza, otwarty CORS.",
       "tags": [
         "dane-statystyczne",
         "otwarte-dane",
@@ -646,8 +646,8 @@
       },
       "updatedAt": "2026-07-20",
       "en": {
-        "displayName": "CBS StatLine Open Data — Statistics Netherlands",
-        "description": "OData REST API of the Dutch statistical office (CBS) for the StatLine database — the Netherlands' economic, demographic and social data across thousands of tables. No key required, open CORS.",
+        "displayName": "CBS StatLine Open Data, Statistics Netherlands",
+        "description": "OData REST API of the Dutch statistical office (CBS) for the StatLine database: the Netherlands' economic, demographic and social data across thousands of tables. No key required, open CORS.",
         "representativeQueries": [
           "Netherlands population by year",
           "Dutch economic data from CBS StatLine"
@@ -656,11 +656,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:ine-tempus3",
-      "displayName": "INE Tempus3 — Instituto Nacional de Estadística (Hiszpania)",
+      "displayName": "INE Tempus3, Instituto Nacional de Estadística (Hiszpania)",
       "type": "application/json",
       "jurisdiction": "ES",
       "url": "https://www.ine.es/dyngs/DAB/index.htm?cid=1099",
-      "description": "REST API hiszpańskiego urzędu statystycznego (INE) do bazy Tempus3 — pełna baza oficjalnych statystyk Hiszpanii (demografia, gospodarka, rynek pracy, ceny). Zwraca JSON, bez klucza, otwarty CORS.",
+      "description": "REST API hiszpańskiego urzędu statystycznego (INE) do bazy Tempus3: pełna baza oficjalnych statystyk Hiszpanii (demografia, gospodarka, rynek pracy, ceny). Zwraca JSON, bez klucza, otwarty CORS.",
       "tags": [
         "dane-statystyczne",
         "otwarte-dane",
@@ -678,8 +678,8 @@
       },
       "updatedAt": "2026-07-20",
       "en": {
-        "displayName": "INE Tempus3 — National Statistics Institute (Spain)",
-        "description": "REST API of Spain's National Statistics Institute (INE) for the Tempus3 database — Spain's full official statistics (demographics, economy, labour market, prices). Returns JSON, no key required, open CORS.",
+        "displayName": "INE Tempus3, National Statistics Institute (Spain)",
+        "description": "REST API of Spain's National Statistics Institute (INE) for the Tempus3 database: Spain's full official statistics (demographics, economy, labour market, prices). Returns JSON, no key required, open CORS.",
         "representativeQueries": [
           "Spain population by year",
           "Spanish economic data from INE"
@@ -688,7 +688,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:brreg-enhetsregisteret",
-      "displayName": "Enhetsregisteret — Norweski Rejestr Podmiotów (Brønnøysund)",
+      "displayName": "Enhetsregisteret: Norweski Rejestr Podmiotów (Brønnøysund)",
       "type": "application/json",
       "jurisdiction": "NO",
       "url": "https://data.brreg.no/enhetsregisteret/api/docs/index.html",
@@ -710,7 +710,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "Enhetsregisteret — Norwegian entity registry (Brønnøysund)",
+        "displayName": "Enhetsregisteret: Norwegian entity registry (Brønnøysund)",
         "description": "Official registry of all Norwegian entities (companies, organisations, public bodies), run by Brønnøysundregistrene. Data by organisation number (organisasjonsnummer). No key required.",
         "representativeQueries": [
           "check a Norwegian company's data by organisation number",
@@ -720,7 +720,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:prh-ytj",
-      "displayName": "YTJ / PRH avoindata — Fiński Rejestr Handlowy",
+      "displayName": "YTJ / PRH avoindata: Fiński Rejestr Handlowy",
       "type": "application/json",
       "jurisdiction": "FI",
       "url": "https://avoindata.prh.fi/ytj_en.html",
@@ -742,7 +742,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "YTJ / PRH avoindata — Finnish business register",
+        "displayName": "YTJ / PRH avoindata: Finnish business register",
         "description": "Official Finnish business register (YTJ), published as open data by PRH (Finnish Patent and Registration Office). Data by Business ID (Y-tunnus). No key required.",
         "representativeQueries": [
           "check a Finnish company's data by Business ID",
@@ -752,7 +752,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:rik-ariregister",
-      "displayName": "e-Business Register (Ariregister) — Estoński Rejestr Handlowy (RIK)",
+      "displayName": "e-Business Register (Ariregister): Estoński Rejestr Handlowy (RIK)",
       "type": "application/json",
       "jurisdiction": "EE",
       "url": "https://avaandmed.ariregister.rik.ee/en",
@@ -774,7 +774,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "e-Business Register (Ariregister) — Estonian business register (RIK)",
+        "displayName": "e-Business Register (Ariregister): Estonian business register (RIK)",
         "description": "Official Estonian business register (Ariregister / e-Business Register), run by the Centre of Registers and Information Systems (RIK). Company data by registry code or name. No key required.",
         "representativeQueries": [
           "check an Estonian company's data by registry code",
@@ -784,7 +784,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:gleif-lei",
-      "displayName": "GLEIF — globalny rejestr identyfikatorów podmiotów prawnych (LEI)",
+      "displayName": "GLEIF: globalny rejestr identyfikatorów podmiotów prawnych (LEI)",
       "type": "application/json",
       "jurisdiction": "INT",
       "url": "https://www.gleif.org/en/lei-data/gleif-api",
@@ -806,7 +806,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "GLEIF — global Legal Entity Identifier (LEI) registry",
+        "displayName": "GLEIF: global Legal Entity Identifier (LEI) registry",
         "description": "Global registry of Legal Entity Identifiers (LEI), maintained by GLEIF. A single LEI identifies a legal entity across borders. Data by LEI code or name. No key required.",
         "representativeQueries": [
           "look up an entity by its global LEI code",
@@ -816,11 +816,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:sec-edgar",
-      "displayName": "SEC EDGAR — rejestr zgłoszeń spółek publicznych USA",
+      "displayName": "SEC EDGAR: rejestr zgłoszeń spółek publicznych USA",
       "type": "application/json",
       "jurisdiction": "US",
       "url": "https://www.sec.gov/edgar/sec-api-documentation",
-      "description": "Oficjalne dane amerykańskiej Komisji Papierów Wartościowych (U.S. Securities and Exchange Commission) z systemu EDGAR — zgłoszenia i dane finansowe spółek notowanych w USA, po numerze CIK. Bez klucza (API wymaga nagłówka User-Agent).",
+      "description": "Oficjalne dane amerykańskiej Komisji Papierów Wartościowych (U.S. Securities and Exchange Commission) z systemu EDGAR: zgłoszenia i dane finansowe spółek notowanych w USA, po numerze CIK. Bez klucza (API wymaga nagłówka User-Agent).",
       "tags": [
         "firmy",
         "rejestr-publiczny",
@@ -838,8 +838,8 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "SEC EDGAR — U.S. public company filings",
-        "description": "Official data from the U.S. Securities and Exchange Commission (SEC) EDGAR system — filings and financial data for U.S.-listed public companies, by CIK number. No key (the API requires a User-Agent header).",
+        "displayName": "SEC EDGAR: U.S. public company filings",
+        "description": "Official data from the U.S. Securities and Exchange Commission (SEC) EDGAR system: filings and financial data for U.S.-listed public companies, by CIK number. No key (the API requires a User-Agent header).",
         "representativeQueries": [
           "fetch a U.S. public company's filings by CIK number",
           "check a U.S. company's financial data from EDGAR"
@@ -848,7 +848,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:data-gov-au",
-      "displayName": "data.gov.au — portal otwartych danych rządu Australii",
+      "displayName": "data.gov.au: portal otwartych danych rządu Australii",
       "type": "application/json",
       "jurisdiction": "AU",
       "url": "https://data.gov.au/",
@@ -869,7 +869,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "data.gov.au — Australian Government open data portal",
+        "displayName": "data.gov.au: Australian Government open data portal",
         "description": "Australia's central government open-data portal, built on CKAN. Over 140,000 datasets from federal, state and local bodies. REST/JSON, no key.",
         "representativeQueries": [
           "search Australian datasets by keyword",
@@ -879,11 +879,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:data-gov-sg",
-      "displayName": "data.gov.sg — portal otwartych danych rządu Singapuru",
+      "displayName": "data.gov.sg: portal otwartych danych rządu Singapuru",
       "type": "application/json",
       "jurisdiction": "SG",
       "url": "https://guide.data.gov.sg/developer-guide/dataset-apis",
-      "description": "Oficjalny portal otwartych danych rządu Singapuru (Open Data API v2). Zbiory z agencji rządowych — gospodarka, transport, środowisko, demografia. REST/JSON, bez klucza.",
+      "description": "Oficjalny portal otwartych danych rządu Singapuru (Open Data API v2). Zbiory z agencji rządowych: gospodarka, transport, środowisko, demografia. REST/JSON, bez klucza.",
       "tags": [
         "otwarte-dane",
         "bezplatne",
@@ -900,8 +900,8 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "data.gov.sg — Singapore Government open data portal",
-        "description": "Singapore's official government open-data portal (Open Data API v2). Datasets from government agencies — economy, transport, environment, demographics. REST/JSON, no key.",
+        "displayName": "data.gov.sg: Singapore Government open data portal",
+        "description": "Singapore's official government open-data portal (Open Data API v2). Datasets from government agencies: economy, transport, environment, demographics. REST/JSON, no key.",
         "representativeQueries": [
           "list Singapore Government datasets",
           "fetch a dataset from data.gov.sg"
@@ -910,7 +910,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:data-gov-il",
-      "displayName": "data.gov.il — portal otwartych danych rządu Izraela",
+      "displayName": "data.gov.il: portal otwartych danych rządu Izraela",
       "type": "application/json",
       "jurisdiction": "IL",
       "url": "https://data.gov.il/",
@@ -931,7 +931,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "data.gov.il — Israel Government open data portal",
+        "displayName": "data.gov.il: Israel Government open data portal",
         "description": "Israel's central government open-data portal, built on CKAN. Thousands of datasets from government bodies, including company-registry (ICA) data. REST/JSON, no key.",
         "representativeQueries": [
           "search Israeli datasets by keyword",
@@ -941,7 +941,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:open-canada",
-      "displayName": "Open Government Canada — portal otwartych danych rządu Kanady",
+      "displayName": "Open Government Canada: portal otwartych danych rządu Kanady",
       "type": "application/json",
       "jurisdiction": "CA",
       "url": "https://open.canada.ca/en/access-our-application-programming-interface-api",
@@ -962,7 +962,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "Open Government Canada — Canadian Government open data portal",
+        "displayName": "Open Government Canada: Canadian Government open data portal",
         "description": "Canada's central government open-data portal (open.canada.ca), built on CKAN. The largest North American government data portal outside the USA. REST/JSON, no key.",
         "representativeQueries": [
           "search Canadian datasets by keyword",
@@ -972,11 +972,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:worldbank",
-      "displayName": "World Bank Open Data — globalne wskaźniki rozwoju",
+      "displayName": "World Bank Open Data: globalne wskaźniki rozwoju",
       "type": "application/json",
       "jurisdiction": "INT",
       "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392",
-      "description": "Otwarte dane Banku Światowego — tysiące wskaźników rozwoju dla wszystkich krajów świata (PKB, demografia, ubóstwo, edukacja). REST/JSON, bez klucza.",
+      "description": "Otwarte dane Banku Światowego: tysiące wskaźników rozwoju dla wszystkich krajów świata (PKB, demografia, ubóstwo, edukacja). REST/JSON, bez klucza.",
       "tags": [
         "dane-statystyczne",
         "otwarte-dane",
@@ -994,8 +994,8 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "World Bank Open Data — global development indicators",
-        "description": "World Bank open data — thousands of development indicators for every country in the world (GDP, demographics, poverty, education). REST/JSON, no key.",
+        "displayName": "World Bank Open Data: global development indicators",
+        "description": "World Bank open data: thousands of development indicators for every country in the world (GDP, demographics, poverty, education). REST/JSON, no key.",
         "representativeQueries": [
           "fetch a development indicator for a country from the World Bank",
           "compare countries' GDP via the World Bank API"
@@ -1004,7 +1004,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:data-gov-my",
-      "displayName": "data.gov.my — portal otwartych danych rządu Malezji",
+      "displayName": "data.gov.my: portal otwartych danych rządu Malezji",
       "type": "application/json",
       "jurisdiction": "MY",
       "url": "https://developer.data.gov.my/",
@@ -1026,7 +1026,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "data.gov.my — Malaysia Government open data portal",
+        "displayName": "data.gov.my: Malaysia Government open data portal",
         "description": "Malaysia's official government open-data portal, run by the Department of Statistics Malaysia (OpenDOSM). A modern, keyless REST API. Data in JSON.",
         "representativeQueries": [
           "fetch a Malaysian dataset by identifier",
@@ -1036,7 +1036,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:datos-gob-cl",
-      "displayName": "datos.gob.cl — portal otwartych danych rządu Chile",
+      "displayName": "datos.gob.cl: portal otwartych danych rządu Chile",
       "type": "application/json",
       "jurisdiction": "CL",
       "url": "https://datos.gob.cl/",
@@ -1057,7 +1057,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "datos.gob.cl — Chile Government open data portal",
+        "displayName": "datos.gob.cl: Chile Government open data portal",
         "description": "Chile's government open-data portal, built on CKAN. Datasets from public institutions. REST/JSON, no key.",
         "representativeQueries": [
           "search Chilean datasets by keyword",
@@ -1067,7 +1067,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:datos-gov-co",
-      "displayName": "datos.gov.co — portal otwartych danych rządu Kolumbii",
+      "displayName": "datos.gov.co: portal otwartych danych rządu Kolumbii",
       "type": "application/json",
       "jurisdiction": "CO",
       "url": "https://www.datos.gov.co/",
@@ -1088,7 +1088,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "datos.gov.co — Colombia Government open data portal",
+        "displayName": "datos.gov.co: Colombia Government open data portal",
         "description": "Colombia's government open-data portal, built on the Socrata (SODA) platform. Thousands of datasets from public institutions. REST/JSON, no key.",
         "representativeQueries": [
           "search Colombian datasets",
@@ -1098,11 +1098,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:ibge",
-      "displayName": "IBGE Serviços de Dados — statystyka Brazylii",
+      "displayName": "IBGE Serviços de Dados: statystyka Brazylii",
       "type": "application/json",
       "jurisdiction": "BR",
       "url": "https://servicodados.ibge.gov.br/api/docs",
-      "description": "Keyless REST API brazylijskiego urzędu statystycznego IBGE (odpowiednik GUS) — dane statystyczne, terytorialne i demograficzne Brazylii. JSON, bez klucza.",
+      "description": "Keyless REST API brazylijskiego urzędu statystycznego IBGE (odpowiednik GUS): dane statystyczne, terytorialne i demograficzne Brazylii. JSON, bez klucza.",
       "tags": [
         "dane-statystyczne",
         "otwarte-dane",
@@ -1120,8 +1120,8 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "IBGE data services — Brazil statistics",
-        "description": "Keyless REST API of Brazil's statistics office IBGE (equivalent of Poland's GUS) — statistical, territorial and demographic data. JSON, no key.",
+        "displayName": "IBGE data services: Brazil statistics",
+        "description": "Keyless REST API of Brazil's statistics office IBGE (equivalent of Poland's GUS): statistical, territorial and demographic data. JSON, no key.",
         "representativeQueries": [
           "fetch Brazil's territorial divisions from IBGE",
           "look up Brazilian statistics"
@@ -1130,11 +1130,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:us-federal-register",
-      "displayName": "US Federal Register — dziennik urzędowy rządu USA",
+      "displayName": "US Federal Register: dziennik urzędowy rządu USA",
       "type": "application/json",
       "jurisdiction": "US",
       "url": "https://www.federalregister.gov/developers/documentation/api/v1",
-      "description": "Keyless REST API dziennika urzędowego rządu federalnego USA (Federal Register) — rozporządzenia, obwieszczenia i akty wykonawcze wraz z metadanymi. JSON, bez klucza.",
+      "description": "Keyless REST API dziennika urzędowego rządu federalnego USA (Federal Register): rozporządzenia, obwieszczenia i akty wykonawcze wraz z metadanymi. JSON, bez klucza.",
       "tags": [
         "prawo",
         "otwarte-dane",
@@ -1152,8 +1152,8 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "US Federal Register — U.S. government daily journal",
-        "description": "Keyless REST API of the U.S. Federal Register — the daily journal of the U.S. federal government — rules, notices and executive actions with metadata. JSON, no key.",
+        "displayName": "US Federal Register: U.S. government daily journal",
+        "description": "Keyless REST API of the U.S. Federal Register, the daily journal of the U.S. federal government: rules, notices and executive actions with metadata. JSON, no key.",
         "representativeQueries": [
           "fetch the latest U.S. Federal Register documents",
           "search U.S. federal rules by agency"
@@ -1162,11 +1162,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:usaspending",
-      "displayName": "USAspending.gov — wydatki rządu federalnego USA",
+      "displayName": "USAspending.gov: wydatki rządu federalnego USA",
       "type": "application/json",
       "jurisdiction": "US",
       "url": "https://api.usaspending.gov/",
-      "description": "Keyless REST API o wydatkach rządu federalnego USA — kontrakty, granty i budżety agencji. Popularne w OSINT i compliance. JSON, bez klucza.",
+      "description": "Keyless REST API o wydatkach rządu federalnego USA: kontrakty, granty i budżety agencji. Popularne w OSINT i compliance. JSON, bez klucza.",
       "tags": [
         "finanse",
         "otwarte-dane",
@@ -1184,8 +1184,8 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "USAspending.gov — U.S. federal spending",
-        "description": "Keyless REST API of U.S. federal spending — contracts, grants and agency budgets. Popular in OSINT and compliance. JSON, no key.",
+        "displayName": "USAspending.gov: U.S. federal spending",
+        "description": "Keyless REST API of U.S. federal spending: contracts, grants and agency budgets. Popular in OSINT and compliance. JSON, no key.",
         "representativeQueries": [
           "fetch U.S. federal agencies and their budgets",
           "look up U.S. government contracts via API"
@@ -1194,7 +1194,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:data-gov-hk",
-      "displayName": "data.gov.hk — portal otwartych danych rządu Hongkongu",
+      "displayName": "data.gov.hk: portal otwartych danych rządu Hongkongu",
       "type": "application/json",
       "jurisdiction": "HK",
       "url": "https://data.gov.hk/en/help/api-spec",
@@ -1215,7 +1215,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "data.gov.hk — Hong Kong Government open data portal",
+        "displayName": "data.gov.hk: Hong Kong Government open data portal",
         "description": "Hong Kong's official government open-data portal, built on CKAN. Datasets from public institutions. REST/JSON, no key.",
         "representativeQueries": [
           "search Hong Kong Government datasets",
@@ -1225,7 +1225,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:datos-gob-ar",
-      "displayName": "datos.gob.ar — portal otwartych danych rządu Argentyny",
+      "displayName": "datos.gob.ar: portal otwartych danych rządu Argentyny",
       "type": "application/json",
       "jurisdiction": "AR",
       "url": "https://datos.gob.ar/",
@@ -1246,7 +1246,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "datos.gob.ar — Argentina Government open data portal",
+        "displayName": "datos.gob.ar: Argentina Government open data portal",
         "description": "Argentina's government open-data portal, built on CKAN. Datasets from public institutions. REST/JSON, no key.",
         "representativeQueries": [
           "search Argentine datasets",
@@ -1256,7 +1256,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:uznemumu-registrs",
-      "displayName": "Uzņēmumu reģistrs — Łotewski Rejestr Przedsiębiorstw (data.gov.lv)",
+      "displayName": "Uzņēmumu reģistrs: Łotewski Rejestr Przedsiębiorstw (data.gov.lv)",
       "type": "application/json",
       "jurisdiction": "LV",
       "url": "https://data.gov.lv/",
@@ -1278,7 +1278,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "Uzņēmumu reģistrs — Latvian Register of Enterprises (data.gov.lv)",
+        "displayName": "Uzņēmumu reģistrs: Latvian Register of Enterprises (data.gov.lv)",
         "description": "Latvia's Register of Enterprises (Uzņēmumu reģistrs) published as open data via the data.gov.lv portal (CKAN). The Latvian equivalent of the KRS. REST/JSON, no key.",
         "representativeQueries": [
           "look up a Latvian company in the register",
@@ -1288,7 +1288,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:gcis-taiwan",
-      "displayName": "GCIS OpenData — Rejestr Firm Tajwanu (MOEA)",
+      "displayName": "GCIS OpenData: Rejestr Firm Tajwanu (MOEA)",
       "type": "application/json",
       "jurisdiction": "TW",
       "url": "https://data.gcis.nat.gov.tw/main/index",
@@ -1310,7 +1310,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "GCIS OpenData — Taiwan company register (MOEA)",
+        "displayName": "GCIS OpenData: Taiwan company register (MOEA)",
         "description": "The official register of all Taiwanese companies, run by GCIS (Taiwan's Ministry of Economic Affairs, MOEA). Data by company registration number. REST/JSON, no key.",
         "representativeQueries": [
           "look up a Taiwanese company by registration number",
@@ -1320,7 +1320,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:companies-house",
-      "displayName": "Companies House — brytyjski rejestr spółek",
+      "displayName": "Companies House: brytyjski rejestr spółek",
       "type": "application/json",
       "jurisdiction": "GB",
       "url": "https://developer.company-information.service.gov.uk/",
@@ -1342,7 +1342,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "Companies House — UK company register",
+        "displayName": "Companies House: UK company register",
         "description": "The official register of all UK companies (Companies House). Data by company number. Requires a free API key.",
         "representativeQueries": [
           "wyszukaj brytyjską spółkę po nazwie",
@@ -1353,7 +1353,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:gbizinfo",
-      "displayName": "gBizINFO — japoński rejestr informacji o firmach",
+      "displayName": "gBizINFO: japoński rejestr informacji o firmach",
       "type": "application/json",
       "jurisdiction": "JP",
       "url": "https://content.info.gbiz.go.jp/api/index.html",
@@ -1375,7 +1375,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "gBizINFO — Japanese corporate information",
+        "displayName": "gBizINFO: Japanese corporate information",
         "description": "A government register of Japanese corporate information (gBizINFO), run by METI. Data linked to the corporate number. Requires a free token.",
         "representativeQueries": [
           "pobierz dane firmy po japońskim numerze korporacyjnym",
@@ -1386,7 +1386,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:houjin-bangou",
-      "displayName": "Houjin Bangou — japoński rejestr numerów korporacyjnych",
+      "displayName": "Houjin Bangou: japoński rejestr numerów korporacyjnych",
       "type": "application/json",
       "jurisdiction": "JP",
       "url": "https://www.houjin-bangou.nta.go.jp/webapi/",
@@ -1408,7 +1408,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "Houjin Bangou — Japanese Corporate Number register",
+        "displayName": "Houjin Bangou: Japanese Corporate Number register",
         "description": "The official Corporate Number (Houjin Bangou) register of all Japanese entities, run by the National Tax Agency (NTA). Requires a free application ID.",
         "representativeQueries": [
           "wyszukaj japońską firmę po nazwie w rejestrze NTA",
@@ -1419,7 +1419,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:nzbn",
-      "displayName": "NZBN — rejestr firm Nowej Zelandii",
+      "displayName": "NZBN: rejestr firm Nowej Zelandii",
       "type": "application/json",
       "jurisdiction": "NZ",
       "url": "https://portal.api.business.govt.nz/api/nzbn",
@@ -1441,7 +1441,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "NZBN — New Zealand business register",
+        "displayName": "NZBN: New Zealand business register",
         "description": "The official register of all New Zealand businesses (NZBN), run by MBIE. Data by NZBN number. Requires a free API key.",
         "representativeQueries": [
           "wyszukaj podmiot z Nowej Zelandii po nazwie",
@@ -1452,7 +1452,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:abn-lookup",
-      "displayName": "ABN Lookup — australijski rejestr firm (ABR)",
+      "displayName": "ABN Lookup: australijski rejestr firm (ABR)",
       "type": "application/json",
       "jurisdiction": "AU",
       "url": "https://abr.business.gov.au/Tools/WebServices",
@@ -1474,7 +1474,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "ABN Lookup — Australian business register (ABR)",
+        "displayName": "ABN Lookup: Australian business register (ABR)",
         "description": "Australia's official business register (ABN Lookup), part of the Australian Business Register. Data by ABN number. Requires a free identifier (GUID).",
         "representativeQueries": [
           "potwierdź status rejestracji kontrahenta z Australii",
@@ -1485,7 +1485,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:kvk",
-      "displayName": "KVK — holenderska Izba Handlowa (Handelsregister)",
+      "displayName": "KVK: holenderska Izba Handlowa (Handelsregister)",
       "type": "application/json",
       "jurisdiction": "NL",
       "url": "https://developers.kvk.nl/",
@@ -1507,7 +1507,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "KVK — Dutch Chamber of Commerce (Trade Register)",
+        "displayName": "KVK: Dutch Chamber of Commerce (Trade Register)",
         "description": "The official Dutch trade register (Handelsregister), run by the KVK Chamber of Commerce. Company data by KVK number. Requires registration and a key (test environment free, production paid per call).",
         "representativeQueries": [
           "wyszukaj holenderski podmiot w Handelsregister",
@@ -1518,7 +1518,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:cro-ireland",
-      "displayName": "CRO — irlandzki rejestr spółek (OpenServices)",
+      "displayName": "CRO: irlandzki rejestr spółek (OpenServices)",
       "type": "application/json",
       "jurisdiction": "IE",
       "url": "https://services.cro.ie/",
@@ -1540,7 +1540,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "CRO — Irish company register (OpenServices)",
+        "displayName": "CRO: Irish company register (OpenServices)",
         "description": "Ireland's official company register (Companies Registration Office), exposed via CRO OpenServices. Data by company number. Requires free registration.",
         "representativeQueries": [
           "wyszukaj irlandzką firmę po nazwie",
@@ -1551,7 +1551,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:cvr-denmark",
-      "displayName": "CVR — duński Centralny Rejestr Firm (Virk)",
+      "displayName": "CVR: duński Centralny Rejestr Firm (Virk)",
       "type": "application/json",
       "jurisdiction": "DK",
       "url": "https://datacvr.virk.dk/artikel/system-til-system-adgang-til-cvr-data",
@@ -1573,7 +1573,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "CVR — Danish Central Business Register (Virk)",
+        "displayName": "CVR: Danish Central Business Register (Virk)",
         "description": "Denmark's official Central Business Register (CVR), exposed via the Virk portal. Data by CVR number. Requires free system-access registration (granted by the Danish Business Authority).",
         "representativeQueries": [
           "wyszukaj duński podmiot w rejestrze CVR",
@@ -1584,7 +1584,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:zefix",
-      "displayName": "Zefix — szwajcarski centralny rejestr firm",
+      "displayName": "Zefix: szwajcarski centralny rejestr firm",
       "type": "application/json",
       "jurisdiction": "CH",
       "url": "https://www.zefix.admin.ch/",
@@ -1606,7 +1606,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "Zefix — Swiss central business index",
+        "displayName": "Zefix: Swiss central business index",
         "description": "Switzerland's official central business index (Zefix), linking the cantonal commercial registers. The PublicREST API returns data by IDE/UID number or name. Requires a free account.",
         "representativeQueries": [
           "wyszukaj szwajcarski podmiot po nazwie w Zefix",
@@ -1617,7 +1617,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:data-gov-in",
-      "displayName": "data.gov.in — portal otwartych danych rządu Indii",
+      "displayName": "data.gov.in: portal otwartych danych rządu Indii",
       "type": "application/json",
       "jurisdiction": "IN",
       "url": "https://data.gov.in/help/how-use-datasets-apis",
@@ -1638,7 +1638,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "data.gov.in — India Government open data portal",
+        "displayName": "data.gov.in: India Government open data portal",
         "description": "India's official open-data portal (Open Government Data Platform India). Thousands of datasets from ministries and agencies. Requires a free API key.",
         "representativeQueries": [
           "wyszukaj dane rządu Indii na data.gov.in",
@@ -1649,7 +1649,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:data-go-kr",
-      "displayName": "data.go.kr — portal danych publicznych Korei Płd.",
+      "displayName": "data.go.kr: portal danych publicznych Korei Płd.",
       "type": "application/json",
       "jurisdiction": "KR",
       "url": "https://www.data.go.kr/",
@@ -1670,7 +1670,7 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "data.go.kr — South Korea public data portal",
+        "displayName": "data.go.kr: South Korea public data portal",
         "description": "South Korea's official public data portal. Thousands of APIs and datasets from public institutions. Requires a free key, granted per service after registration.",
         "representativeQueries": [
           "wyszukaj usługę API na data.go.kr",
@@ -1681,11 +1681,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:us-census",
-      "displayName": "US Census Bureau — statystyka USA",
+      "displayName": "US Census Bureau: statystyka USA",
       "type": "application/json",
       "jurisdiction": "US",
       "url": "https://www.census.gov/data/developers/data-sets.html",
-      "description": "Amerykański urząd statystyczny (U.S. Census Bureau) — odpowiednik GUS. REST API udostępnia dane demograficzne i gospodarcze USA (spis powszechny, ACS, dane biznesowe). Wymaga darmowego klucza API.",
+      "description": "Amerykański urząd statystyczny (U.S. Census Bureau), odpowiednik GUS. REST API udostępnia dane demograficzne i gospodarcze USA (spis powszechny, ACS, dane biznesowe). Wymaga darmowego klucza API.",
       "tags": [
         "dane-statystyczne",
         "bezplatne",
@@ -1702,8 +1702,8 @@
       },
       "updatedAt": "2026-08-14",
       "en": {
-        "displayName": "US Census Bureau — U.S. statistics",
-        "description": "The U.S. Census Bureau — the American equivalent of Poland's GUS. Its REST API exposes U.S. demographic and economic data (the census, ACS, business data). Requires a free API key.",
+        "displayName": "US Census Bureau: U.S. statistics",
+        "description": "The U.S. Census Bureau, the American equivalent of Poland's GUS. Its REST API exposes U.S. demographic and economic data (the census, ACS, business data). Requires a free API key.",
         "representativeQueries": [
           "sprawdź statystyki ekonomiczne USA po obszarze",
           "look up U.S. economic statistics by area"
@@ -1713,11 +1713,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:borme-es",
-      "displayName": "BORME — hiszpański rejestr handlowy (BOE)",
+      "displayName": "BORME: hiszpański rejestr handlowy (BOE)",
       "type": "application/json",
       "jurisdiction": "ES",
       "url": "https://www.boe.es/datosabiertos/",
-      "description": "Boletín Oficial del Registro Mercantil (BORME) to oficjalny dziennik hiszpańskiego rejestru handlowego, wydawany przez agencję BOE. API otwartych danych zwraca dzienne wykazy zdarzeń rejestrowych — zawiązania spółek, zmiany kapitału, powołania i wykreślenia. Bez klucza.",
+      "description": "Boletín Oficial del Registro Mercantil (BORME) to oficjalny dziennik hiszpańskiego rejestru handlowego, wydawany przez agencję BOE. API otwartych danych zwraca dzienne wykazy zdarzeń rejestrowych: zawiązania spółek, zmiany kapitału, powołania i wykreślenia. Bez klucza.",
       "tags": [
         "firmy",
         "rejestr-publiczny",
@@ -1735,8 +1735,8 @@
       },
       "updatedAt": "2026-08-24",
       "en": {
-        "displayName": "BORME — Spanish commercial register (BOE)",
-        "description": "The Boletín Oficial del Registro Mercantil (BORME) is the official gazette of the Spanish commercial register, published by the BOE agency. The open-data API returns daily lists of registry events — company incorporations, capital changes, appointments and dissolutions. No key required.",
+        "displayName": "BORME: Spanish commercial register (BOE)",
+        "description": "The Boletín Oficial del Registro Mercantil (BORME) is the official gazette of the Spanish commercial register, published by the BOE agency. The open-data API returns daily lists of registry events: company incorporations, capital changes, appointments and dissolutions. No key required.",
         "representativeQueries": [
           "śledź zmiany kapitału i władz spółek w hiszpańskim rejestrze handlowym",
           "track Spanish company capital and board changes from the commercial register"
@@ -1745,11 +1745,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:rpo-sk",
-      "displayName": "RPO — słowacki Rejestr Osób Prawnych",
+      "displayName": "RPO: słowacki Rejestr Osób Prawnych",
       "type": "application/json",
       "jurisdiction": "SK",
       "url": "https://www.statistics.sk/",
-      "description": "Register právnických osôb (RPO) to oficjalny słowacki rejestr osób prawnych, prowadzony przez Urząd Statystyczny Republiki Słowackiej. Publiczne API zwraca dane firmy po numerze IČO lub nazwie — nazwę (z historią zmian), adres, formę prawną, organy statutowe i status. Bez klucza.",
+      "description": "Register právnických osôb (RPO) to oficjalny słowacki rejestr osób prawnych, prowadzony przez Urząd Statystyczny Republiki Słowackiej. Publiczne API zwraca dane firmy po numerze IČO lub nazwie: nazwę (z historią zmian), adres, formę prawną, organy statutowe i status. Bez klucza.",
       "tags": [
         "firmy",
         "rejestr-publiczny",
@@ -1767,8 +1767,8 @@
       },
       "updatedAt": "2026-08-24",
       "en": {
-        "displayName": "RPO — Slovak Register of Legal Entities",
-        "description": "The Register právnických osôb (RPO) is Slovakia's official register of legal entities, maintained by the Statistical Office of the Slovak Republic. The public API returns a company's data by IČO number or name — name (with change history), address, legal form, statutory bodies and status. No key required.",
+        "displayName": "RPO: Slovak Register of Legal Entities",
+        "description": "The Register právnických osôb (RPO) is Slovakia's official register of legal entities, maintained by the Statistical Office of the Slovak Republic. The public API returns a company's data by IČO number or name: name (with change history), address, legal form, statutory bodies and status. No key required.",
         "representativeQueries": [
           "wyszukaj słowacki podmiot po nazwie w RPO",
           "search a Slovak legal entity by name in RPO"
@@ -1777,11 +1777,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:jar-lt",
-      "displayName": "JAR — litewski Rejestr Osób Prawnych",
+      "displayName": "JAR: litewski Rejestr Osób Prawnych",
       "type": "application/json",
       "jurisdiction": "LT",
       "url": "https://www.registrucentras.lt/",
-      "description": "Juridinių asmenų registras (JAR) to litewski rejestr osób prawnych prowadzony przez Registrų centras, udostępniany przez krajowy portal otwartych danych data.gov.lt (API Spinta). Zwraca dane podmiotu po kodzie (ja_kodas) — nazwę, adres, datę rejestracji, formę prawną i status. Bez klucza.",
+      "description": "Juridinių asmenų registras (JAR) to litewski rejestr osób prawnych prowadzony przez Registrų centras, udostępniany przez krajowy portal otwartych danych data.gov.lt (API Spinta). Zwraca dane podmiotu po kodzie (ja_kodas): nazwę, adres, datę rejestracji, formę prawną i status. Bez klucza.",
       "tags": [
         "firmy",
         "rejestr-publiczny",
@@ -1799,8 +1799,8 @@
       },
       "updatedAt": "2026-08-24",
       "en": {
-        "displayName": "JAR — Lithuanian Register of Legal Entities",
-        "description": "The Juridinių asmenų registras (JAR) is Lithuania's register of legal entities, maintained by Registrų centras and served through the national open-data portal data.gov.lt (Spinta API). It returns an entity's data by code (ja_kodas) — name, address, registration date, legal form and status. No key required.",
+        "displayName": "JAR: Lithuanian Register of Legal Entities",
+        "description": "The Juridinių asmenų registras (JAR) is Lithuania's register of legal entities, maintained by Registrų centras and served through the national open-data portal data.gov.lt (Spinta API). It returns an entity's data by code (ja_kodas): name, address, registration date, legal form and status. No key required.",
         "representativeQueries": [
           "przefiltruj litewskie podmioty po formie prawnej lub dacie rejestracji",
           "filter Lithuanian entities by legal form or registration date"
@@ -1809,11 +1809,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:fred-us",
-      "displayName": "FRED — dane ekonomiczne Rezerwy Federalnej (St. Louis)",
+      "displayName": "FRED: dane ekonomiczne Rezerwy Federalnej (St. Louis)",
       "type": "application/json",
       "jurisdiction": "US",
       "url": "https://fred.stlouisfed.org/",
-      "description": "FRED (Federal Reserve Economic Data) — serwis Banku Rezerwy Federalnej w St. Louis z setkami tysięcy szeregów czasowych danych ekonomicznych USA i świata. REST API w formacie JSON, wymaga bezpłatnego klucza.",
+      "description": "FRED (Federal Reserve Economic Data): serwis Banku Rezerwy Federalnej w St. Louis z setkami tysięcy szeregów czasowych danych ekonomicznych USA i świata. REST API w formacie JSON, wymaga bezpłatnego klucza.",
       "tags": [
         "statystyka",
         "ekonomia",
@@ -1831,8 +1831,8 @@
       },
       "updatedAt": "2026-08-24",
       "en": {
-        "displayName": "FRED — Federal Reserve economic data (St. Louis)",
-        "description": "FRED (Federal Reserve Economic Data) — a Federal Reserve Bank of St. Louis service with hundreds of thousands of US and global economic time series. REST API in JSON; requires a free key.",
+        "displayName": "FRED: Federal Reserve economic data (St. Louis)",
+        "description": "FRED (Federal Reserve Economic Data): a Federal Reserve Bank of St. Louis service with hundreds of thousands of US and global economic time series. REST API in JSON; requires a free key.",
         "representativeQueries": [
           "sprawdź inflację CPI USA (CPIAUCSL) w FRED",
           "look up US CPI inflation (CPIAUCSL) in FRED"
@@ -1842,7 +1842,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:ajpes-prs-si",
-      "displayName": "AJPES PRS — słoweński rejestr firm (Poslovni register Slovenije)",
+      "displayName": "AJPES PRS: słoweński rejestr firm (Poslovni register Slovenije)",
       "type": "application/json",
       "jurisdiction": "SI",
       "url": "https://www.ajpes.si/",
@@ -1864,7 +1864,7 @@
       },
       "updatedAt": "2026-08-24",
       "en": {
-        "displayName": "AJPES PRS — Slovenian business register",
+        "displayName": "AJPES PRS: Slovenian business register",
         "description": "Slovenia's PRS business register (Poslovni register Slovenije), maintained by AJPES. The public REST API (Swagger docs) returns entity data by registration number or name. Requires free registration.",
         "representativeQueries": [
           "pobierz dane podmiotu po matična številka w AJPES",
@@ -1875,7 +1875,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:edr-ua",
-      "displayName": "EDR — ukraiński Jednolity Rejestr Państwowy (osoby prawne i przedsiębiorcy)",
+      "displayName": "EDR: ukraiński Jednolity Rejestr Państwowy (osoby prawne i przedsiębiorcy)",
       "type": "application/json",
       "jurisdiction": "UA",
       "url": "https://data.gov.ua/dataset/a1799820-195b-4982-8141-6e84f58103e7",
@@ -1898,7 +1898,7 @@
       },
       "updatedAt": "2026-08-24",
       "en": {
-        "displayName": "EDR — Ukrainian Unified State Register (legal entities & entrepreneurs)",
+        "displayName": "EDR: Ukrainian Unified State Register (legal entities & entrepreneurs)",
         "description": "Ukraine's Unified State Register (EDR) of legal entities and entrepreneurs, maintained by the Ministry of Justice and served keyless via data.gov.ua (CKAN) as periodic bulk XML dumps.",
         "representativeQueries": [
           "sprawdź metadane i pliki zbioru EDR przez API CKAN",
@@ -1908,11 +1908,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:bolagsverket-se",
-      "displayName": "Bolagsverket — szwedzki rejestr firm (Värdefulla datamängder)",
+      "displayName": "Bolagsverket: szwedzki rejestr firm (Värdefulla datamängder)",
       "type": "application/json",
       "jurisdiction": "SE",
       "url": "https://bolagsverket.se/apierochoppnadata",
-      "description": "Bolagsverket to szwedzki urząd rejestracji firm. Darmowe API „Värdefulla datamängder” (Wartościowe zbiory danych) udostępnia informacje o firmach — numer organizacyjny, nazwę, kody działalności (SNI), formę prawną i sprawozdania finansowe — plus dane ze Statistiska centralbyrån (SCB). REST/JSON, autoryzacja OAuth2, bez umowy.",
+      "description": "Bolagsverket to szwedzki urząd rejestracji firm. Darmowe API „Värdefulla datamängder” (Wartościowe zbiory danych) udostępnia informacje o firmach: numer organizacyjny, nazwę, kody działalności (SNI), formę prawną i sprawozdania finansowe, plus dane ze Statistiska centralbyrån (SCB). REST/JSON, autoryzacja OAuth2, bez umowy.",
       "tags": [
         "firmy",
         "rejestr-publiczny",
@@ -1930,8 +1930,8 @@
       },
       "updatedAt": "2026-08-24",
       "en": {
-        "displayName": "Bolagsverket — Swedish company register (Valuable Datasets)",
-        "description": "Bolagsverket is Sweden's companies registration office. Its free 'Värdefulla datamängder' (Valuable Datasets) API exposes company information — organization number, name, activity codes (SNI), legal form and annual reports — plus data from Statistics Sweden (SCB). REST/JSON, OAuth2 authorization, no agreement required.",
+        "displayName": "Bolagsverket: Swedish company register (Valuable Datasets)",
+        "description": "Bolagsverket is Sweden's companies registration office. Its free 'Värdefulla datamängder' (Valuable Datasets) API exposes company information: organization number, name, activity codes (SNI), legal form and annual reports, plus data from Statistics Sweden (SCB). REST/JSON, OAuth2 authorization, no agreement required.",
         "representativeQueries": [
           "pobierz sprawozdania finansowe i kody SNI szwedzkiej firmy",
           "fetch a Swedish company's annual reports and SNI codes"
@@ -1941,7 +1941,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:brasilapi-cnpj",
-      "displayName": "BrasilAPI — CNPJ (rejestr firm)",
+      "displayName": "BrasilAPI: CNPJ (rejestr firm)",
       "type": "application/json",
       "jurisdiction": "BR",
       "url": "https://brasilapi.com.br/docs",
@@ -1960,11 +1960,11 @@
       "metadata": {
         "auth": "brak",
         "format": "REST/JSON",
-        "instytucja": "BrasilAPI (projekt społecznościowy) — dane z rejestru CNPJ Receita Federal (brazylijski urząd skarbowy)"
+        "instytucja": "BrasilAPI (projekt społecznościowy), dane z rejestru CNPJ Receita Federal (brazylijski urząd skarbowy)"
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "BrasilAPI — CNPJ (company register)",
+        "displayName": "BrasilAPI: CNPJ (company register)",
         "description": "Brazil's company register (CNPJ) via BrasilAPI. Receita Federal data: name, address, CNAE codes, partners (QSA), status. REST/JSON, keyless, open CORS.",
         "representativeQueries": [
           "Look up Banco do Brasil's company details by CNPJ 00.000.000/0001-91",
@@ -2007,7 +2007,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:ny-dos",
-      "displayName": "Active Corporations — rejestr czynnych spółek stanu Nowy Jork (NY DOS)",
+      "displayName": "Active Corporations: rejestr czynnych spółek stanu Nowy Jork (NY DOS)",
       "type": "application/json",
       "jurisdiction": "US",
       "url": "https://data.ny.gov/Economic-Development/Active-Corporations-Beginning-1800/n9v6-gdp6",
@@ -2027,11 +2027,11 @@
       "metadata": {
         "auth": "brak",
         "format": "REST/JSON (Socrata)",
-        "instytucja": "New York State Department of State — Wydział Korporacji (Division of Corporations)"
+        "instytucja": "New York State Department of State, Wydział Korporacji (Division of Corporations)"
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "Active Corporations — New York State company register (NY Department of State)",
+        "displayName": "Active Corporations: New York State company register (NY Department of State)",
         "description": "Official dataset of active corporations registered with the New York State Department of State. REST/JSON on the Socrata portal data.ny.gov, SoQL queries. No key.",
         "representativeQueries": [
           "find active corporations in Kings County in the New York State register",
@@ -2147,7 +2147,7 @@
       "type": "application/xml",
       "jurisdiction": "INT",
       "url": "https://www.un.org/securitycouncil/content/un-sc-consolidated-list",
-      "description": "Oficjalna skonsolidowana lista sankcyjna Rady Bezpieczeństwa ONZ w formacie XML — osoby i podmioty objęte sankcjami. Bez klucza.",
+      "description": "Oficjalna skonsolidowana lista sankcyjna Rady Bezpieczeństwa ONZ w formacie XML: osoby i podmioty objęte sankcjami. Bez klucza.",
       "tags": [
         "sankcje",
         "rejestr-publiczny",
@@ -2168,7 +2168,7 @@
       "updatedAt": "2026-09-09",
       "en": {
         "displayName": "UN Security Council Consolidated Sanctions List",
-        "description": "Official UN Security Council Consolidated Sanctions List as XML — individuals and entities under UN sanctions. No API key required.",
+        "description": "Official UN Security Council Consolidated Sanctions List as XML: individuals and entities under UN sanctions. No API key required.",
         "representativeQueries": [
           "Is this person on the UN Security Council sanctions list?",
           "Download the full consolidated list of UN-sanctioned entities",
@@ -2183,7 +2183,7 @@
       "type": "application/xml",
       "jurisdiction": "EU",
       "url": "https://finance.ec.europa.eu/eu-and-world/sanctions-restrictive-measures/overview-sanctions-and-related-resources_en",
-      "description": "Oficjalna skonsolidowana lista sankcji finansowych UE (FSF) Komisji Europejskiej (DG FISMA). Pliki XML/CSV. Bez klucza — stały publiczny token w adresie URL.",
+      "description": "Oficjalna skonsolidowana lista sankcji finansowych UE (FSF) Komisji Europejskiej (DG FISMA). Pliki XML/CSV. Bez klucza: stały publiczny token w adresie URL.",
       "tags": [
         "sankcje",
         "rejestr-publiczny",
@@ -2198,12 +2198,12 @@
       "metadata": {
         "auth": "brak",
         "format": "XML / CSV",
-        "instytucja": "Komisja Europejska — Dyrekcja Generalna ds. Stabilności Finansowej, Usług Finansowych i Unii Rynków Kapitałowych (DG FISMA)"
+        "instytucja": "Komisja Europejska, Dyrekcja Generalna ds. Stabilności Finansowej, Usług Finansowych i Unii Rynków Kapitałowych (DG FISMA)"
       },
       "updatedAt": "2026-09-09",
       "en": {
         "displayName": "EU Consolidated Financial Sanctions List (FSF)",
-        "description": "Official EU Consolidated Financial Sanctions List (FSF) from the European Commission (DG FISMA). XML/CSV files. Keyless — a fixed public token in the URL.",
+        "description": "Official EU Consolidated Financial Sanctions List (FSF) from the European Commission (DG FISMA). XML/CSV files. Keyless: a fixed public token in the URL.",
         "representativeQueries": [
           "Download the current EU consolidated financial sanctions list as XML",
           "Check whether a person or entity appears on the EU FSF sanctions list",
@@ -2213,7 +2213,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:bundesbank",
-      "displayName": "Deutsche Bundesbank — statystyczne API SDMX",
+      "displayName": "Deutsche Bundesbank: statystyczne API SDMX",
       "type": "application/xml",
       "jurisdiction": "DE",
       "url": "https://api.statistiken.bundesbank.de/doc/index.html",
@@ -2236,7 +2236,7 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "Deutsche Bundesbank — statistical SDMX API",
+        "displayName": "Deutsche Bundesbank: statistical SDMX API",
         "description": "Official SDMX statistical API of Germany's central bank (Deutsche Bundesbank): exchange rates, interest rates and monetary data as time series. No key required.",
         "representativeQueries": [
           "ECB EUR/USD reference rate from the Bundesbank API",
@@ -2246,7 +2246,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:snb",
-      "displayName": "Portal danych — Szwajcarski Bank Narodowy (SNB)",
+      "displayName": "Portal danych, Szwajcarski Bank Narodowy (SNB)",
       "type": "application/json",
       "jurisdiction": "CH",
       "url": "https://data.snb.ch/en",
@@ -2268,7 +2268,7 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "Data portal — Swiss National Bank (SNB)",
+        "displayName": "Data portal, Swiss National Bank (SNB)",
         "description": "Official REST/JSON API of the Swiss National Bank (SNB) data portal. Time series: interest rates, exchange rates, monetary aggregates. No key required.",
         "representativeQueries": [
           "fetch the SNB interest-rate time series as JSON",
@@ -2278,7 +2278,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:riksbank-swea",
-      "displayName": "Kursy walut i stopy procentowe — API SWEA (Sveriges Riksbank)",
+      "displayName": "Kursy walut i stopy procentowe, API SWEA (Sveriges Riksbank)",
       "type": "application/json",
       "jurisdiction": "SE",
       "url": "https://www.riksbank.se/en-gb/statistics/interest-rates-and-exchange-rates/retrieving-interest-rates-and-exchange-rates-via-api/",
@@ -2300,7 +2300,7 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "Exchange rates and interest rates — SWEA API (Sveriges Riksbank)",
+        "displayName": "Exchange rates and interest rates, SWEA API (Sveriges Riksbank)",
         "description": "Public REST API of Sweden's central bank (SWEA): exchange rates, interest rates and financial series in JSON. No key required.",
         "representativeQueries": [
           "what is today's SEK to USD rate per the Riksbank",
@@ -2310,11 +2310,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:bank-of-england",
-      "displayName": "Bank Anglii — Interaktywna Baza Danych Statystycznych (IADB)",
+      "displayName": "Bank Anglii: Interaktywna Baza Danych Statystycznych (IADB)",
       "type": "text/csv",
       "jurisdiction": "GB",
       "url": "https://www.bankofengland.co.uk/boeapps/database/",
-      "description": "Interaktywna Baza Danych Statystycznych Banku Anglii (IADB): szeregi czasowe po kodzie serii w formacie CSV — kursy walut, stopy, agregaty monetarne. Bez klucza.",
+      "description": "Interaktywna Baza Danych Statystycznych Banku Anglii (IADB): szeregi czasowe po kodzie serii w formacie CSV, kursy walut, stopy, agregaty monetarne. Bez klucza.",
       "tags": [
         "finanse",
         "dane-statystyczne",
@@ -2332,8 +2332,8 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "Bank of England — Interactive Statistical Database (IADB)",
-        "description": "Bank of England Interactive Statistical Database (IADB): download time series by series code as CSV — exchange rates, interest rates, monetary aggregates. No key required.",
+        "displayName": "Bank of England: Interactive Statistical Database (IADB)",
+        "description": "Bank of England Interactive Statistical Database (IADB): download time series by series code as CSV, exchange rates, interest rates, monetary aggregates. No key required.",
         "representativeQueries": [
           "download the US dollar to sterling rate (XUDLUSS) from the Bank of England database",
           "historical Bank of England official Bank Rate as CSV"
@@ -2342,11 +2342,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:oecd-sdmx",
-      "displayName": "OECD — statystyki międzynarodowe (SDMX)",
+      "displayName": "OECD: statystyki międzynarodowe (SDMX)",
       "type": "application/vnd.sdmx.data+json",
       "jurisdiction": "INT",
       "url": "https://data-explorer.oecd.org/",
-      "description": "Oficjalne API statystyczne OECD w standardzie SDMX — dane gospodarcze i społeczne krajów członkowskich, w formatach SDMX-JSON, SDMX-ML i CSV. Bez klucza.",
+      "description": "Oficjalne API statystyczne OECD w standardzie SDMX: dane gospodarcze i społeczne krajów członkowskich, w formatach SDMX-JSON, SDMX-ML i CSV. Bez klucza.",
       "tags": [
         "dane-statystyczne",
         "otwarte-dane",
@@ -2364,8 +2364,8 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "OECD — international statistics (SDMX)",
-        "description": "Official OECD statistics API built on the SDMX standard — economic and social data for member countries, in SDMX-JSON, SDMX-ML and CSV. No key required.",
+        "displayName": "OECD: international statistics (SDMX)",
+        "description": "Official OECD statistics API built on the SDMX standard: economic and social data for member countries, in SDMX-JSON, SDMX-ML and CSV. No key required.",
         "representativeQueries": [
           "compare GDP per capita across OECD countries",
           "inflation rate across OECD countries in recent years"
@@ -2374,7 +2374,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:bis-stats",
-      "displayName": "Bank Rozrachunków Międzynarodowych (BIS) — statystyki SDMX",
+      "displayName": "Bank Rozrachunków Międzynarodowych (BIS): statystyki SDMX",
       "type": "application/xml",
       "jurisdiction": "INT",
       "url": "https://data.bis.org/",
@@ -2396,7 +2396,7 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "Bank for International Settlements (BIS) — SDMX statistics",
+        "displayName": "Bank for International Settlements (BIS): SDMX statistics",
         "description": "Official SDMX-compliant REST API for Bank for International Settlements (BIS) statistics: policy rates, banking, credit and exchange-rate data. No key required.",
         "representativeQueries": [
           "what is a central bank's current policy rate per the BIS",
@@ -2406,7 +2406,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:who-gho",
-      "displayName": "WHO Global Health Observatory — globalne statystyki zdrowotne",
+      "displayName": "WHO Global Health Observatory: globalne statystyki zdrowotne",
       "type": "application/json",
       "jurisdiction": "INT",
       "url": "https://www.who.int/data/gho/info/gho-odata-api",
@@ -2428,7 +2428,7 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "WHO Global Health Observatory — global health statistics",
+        "displayName": "WHO Global Health Observatory: global health statistics",
         "description": "Official OData API of World Health Organization health statistics (WHO GHO). Thousands of health indicators for countries worldwide, JSON. No key.",
         "representativeQueries": [
           "fetch a WHO health indicator for a given country",
@@ -2438,7 +2438,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:unesco-uis",
-      "displayName": "UIS — statystyki UNESCO (edukacja, nauka, kultura)",
+      "displayName": "UIS: statystyki UNESCO (edukacja, nauka, kultura)",
       "type": "application/json",
       "jurisdiction": "INT",
       "url": "https://databrowser.uis.unesco.org/",
@@ -2460,7 +2460,7 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "UIS — UNESCO statistics (education, science, culture)",
+        "displayName": "UIS: UNESCO statistics (education, science, culture)",
         "description": "Official REST/JSON API of the UNESCO Institute for Statistics (UIS): education, science, culture and technology indicators for countries worldwide. No key.",
         "representativeQueries": [
           "primary-school completion rate in Poland",
@@ -2470,7 +2470,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:un-comtrade",
-      "displayName": "UN Comtrade — statystyki handlu międzynarodowego",
+      "displayName": "UN Comtrade: statystyki handlu międzynarodowego",
       "type": "application/json",
       "jurisdiction": "INT",
       "url": "https://uncomtrade.org/docs/un-comtrade-api/",
@@ -2492,7 +2492,7 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "UN Comtrade — international trade statistics",
+        "displayName": "UN Comtrade: international trade statistics",
         "description": "Official REST/JSON API for UN international trade statistics (UN Comtrade): goods exports and imports by country and HS code. Keyless preview tier, 500-row cap.",
         "representativeQueries": [
           "a country's goods exports in 2023 by HS commodity code",
@@ -2502,7 +2502,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:ons-uk",
-      "displayName": "Statystyka publiczna Wielkiej Brytanii — Office for National Statistics",
+      "displayName": "Statystyka publiczna Wielkiej Brytanii, Office for National Statistics",
       "type": "application/json",
       "jurisdiction": "GB",
       "url": "https://developer.ons.gov.uk/",
@@ -2524,7 +2524,7 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "UK official statistics — Office for National Statistics",
+        "displayName": "UK official statistics, Office for National Statistics",
         "description": "Official REST/JSON API for UK official statistics from the Office for National Statistics (ONS). Datasets, editions, versions and observations. No API key.",
         "representativeQueries": [
           "list the ONS statistical datasets",
@@ -2534,7 +2534,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:statcan",
-      "displayName": "Web Data Service (WDS) — urząd statystyczny Kanady",
+      "displayName": "Web Data Service (WDS), urząd statystyczny Kanady",
       "type": "application/json",
       "jurisdiction": "CA",
       "url": "https://www.statcan.gc.ca/en/developers/wds",
@@ -2556,7 +2556,7 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "Web Data Service (WDS) — Statistics Canada",
+        "displayName": "Web Data Service (WDS), Statistics Canada",
         "description": "Official REST API of Canada's statistical office (Statistics Canada WDS). Thousands of data tables on Canada's economy, inflation and demographics. JSON, no key, open CORS.",
         "representativeQueries": [
           "fetch a data table from Statistics Canada by product id (productId)",
@@ -2566,7 +2566,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:abs-australia",
-      "displayName": "ABS Data API — Australijskie Biuro Statystyczne (SDMX)",
+      "displayName": "ABS Data API, Australijskie Biuro Statystyczne (SDMX)",
       "type": "application/xml",
       "jurisdiction": "AU",
       "url": "https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis",
@@ -2588,7 +2588,7 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "ABS Data API — Australian Bureau of Statistics (SDMX)",
+        "displayName": "ABS Data API, Australian Bureau of Statistics (SDMX)",
         "description": "Official SDMX-compliant REST API of the Australian Bureau of Statistics (ABS). Economic, social and Census data as SDMX-ML, JSON and CSV. No key required.",
         "representativeQueries": [
           "fetch the Australian consumer price index (CPI) from 2020 onward",
@@ -2598,11 +2598,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:cso-ireland",
-      "displayName": "PxStat — Centralny Urząd Statystyczny (Irlandia)",
+      "displayName": "PxStat, Centralny Urząd Statystyczny (Irlandia)",
       "type": "application/json",
       "jurisdiction": "IE",
       "url": "https://data.cso.ie/",
-      "description": "REST API irlandzkiego urzędu statystycznego (CSO) do bazy PxStat — dane demograficzne, gospodarcze i społeczne Irlandii w formacie JSON-stat 2.0. Bez klucza.",
+      "description": "REST API irlandzkiego urzędu statystycznego (CSO) do bazy PxStat: dane demograficzne, gospodarcze i społeczne Irlandii w formacie JSON-stat 2.0. Bez klucza.",
       "tags": [
         "dane-statystyczne",
         "otwarte-dane",
@@ -2620,8 +2620,8 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "PxStat — Central Statistics Office (Ireland)",
-        "description": "REST API of Ireland's Central Statistics Office (CSO) for the PxStat database — Ireland's demographic, economic and social data in JSON-stat 2.0 format. No key required.",
+        "displayName": "PxStat, Central Statistics Office (Ireland)",
+        "description": "REST API of Ireland's Central Statistics Office (CSO) for the PxStat database: Ireland's demographic, economic and social data in JSON-stat 2.0 format. No key required.",
         "representativeQueries": [
           "what was the change in Ireland's population in the 2011–2016 census",
           "fetch an Irish statistics dataset in JSON-stat format by its matrix code"
@@ -2630,11 +2630,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:statbank-dk",
-      "displayName": "StatBank API — urząd statystyczny Danii (Danmarks Statistik)",
+      "displayName": "StatBank API, urząd statystyczny Danii (Danmarks Statistik)",
       "type": "application/json",
       "jurisdiction": "DK",
       "url": "https://www.dst.dk/en/Statistik/hjaelp-til-statistikbanken/api",
-      "description": "Oficjalne REST API duńskiego urzędu statystycznego (Danmarks Statistik) do bazy StatBank — dane demograficzne, gospodarcze i społeczne Danii. Bez klucza, otwarty CORS.",
+      "description": "Oficjalne REST API duńskiego urzędu statystycznego (Danmarks Statistik) do bazy StatBank: dane demograficzne, gospodarcze i społeczne Danii. Bez klucza, otwarty CORS.",
       "tags": [
         "dane-statystyczne",
         "otwarte-dane",
@@ -2652,8 +2652,8 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "StatBank API — Statistics Denmark",
-        "description": "Official REST API of Statistics Denmark (Danmarks Statistik) for the StatBank database — Denmark's demographic, economic and social data. No key, open CORS.",
+        "displayName": "StatBank API, Statistics Denmark",
+        "description": "Official REST API of Statistics Denmark (Danmarks Statistik) for the StatBank database: Denmark's demographic, economic and social data. No key, open CORS.",
         "representativeQueries": [
           "Denmark's population by region",
           "Danish demographic data from StatBank"
@@ -2662,7 +2662,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:scb-sweden",
-      "displayName": "PxWeb API — szwedzki urząd statystyczny (SCB)",
+      "displayName": "PxWeb API, szwedzki urząd statystyczny (SCB)",
       "type": "application/json",
       "jurisdiction": "SE",
       "url": "https://www.scb.se/en/services/open-data-api/",
@@ -2684,7 +2684,7 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "PxWeb API — Statistics Sweden (SCB)",
+        "displayName": "PxWeb API, Statistics Sweden (SCB)",
         "description": "REST API of Statistics Sweden (SCB) for the Statistikdatabasen database (PxWeb). Sweden's demographic and economic data in JSON-stat format. No key required.",
         "representativeQueries": [
           "Sweden's population by year",
@@ -2694,7 +2694,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:mospi-india",
-      "displayName": "eSankhyiki (MoSPI) — statystyka Indii",
+      "displayName": "eSankhyiki (MoSPI): statystyka Indii",
       "type": "application/json",
       "jurisdiction": "IN",
       "url": "https://esankhyiki.mospi.gov.in/",
@@ -2717,7 +2717,7 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "eSankhyiki (MoSPI) — India statistics",
+        "displayName": "eSankhyiki (MoSPI): India statistics",
         "description": "Official REST API of India's economic statistics (MoSPI eSankhyiki): Wholesale Price Index (WPI) and other macro series as JSON. No key required; server-side only.",
         "representativeQueries": [
           "wholesale price index for India in 2023",
@@ -2728,7 +2728,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:contracts-finder-uk",
-      "displayName": "Contracts Finder — brytyjskie API zamówień publicznych (OCDS)",
+      "displayName": "Contracts Finder: brytyjskie API zamówień publicznych (OCDS)",
       "type": "application/json",
       "jurisdiction": "GB",
       "url": "https://www.contractsfinder.service.gov.uk/apidocumentation",
@@ -2750,7 +2750,7 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "Contracts Finder — UK public procurement API (OCDS)",
+        "displayName": "Contracts Finder: UK public procurement API (OCDS)",
         "description": "Official REST API of the UK's Contracts Finder procurement register. Tender and award notices in the Open Contracting Data Standard (OCDS 1.1), JSON. No key.",
         "representativeQueries": [
           "find UK public procurement notices published after a given date",
@@ -2760,7 +2760,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:ted-europa",
-      "displayName": "TED (Tenders Electronic Daily) — API zamówień publicznych UE",
+      "displayName": "TED (Tenders Electronic Daily): API zamówień publicznych UE",
       "type": "application/json",
       "jurisdiction": "EU",
       "url": "https://docs.ted.europa.eu/api/latest/index.html",
@@ -2782,7 +2782,7 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "TED (Tenders Electronic Daily) — EU public procurement API",
+        "displayName": "TED (Tenders Electronic Daily): EU public procurement API",
         "description": "Official REST API for EU public procurement notices (TED). Search and download notices with no key; a key is only needed to submit notices.",
         "representativeQueries": [
           "find current EU tenders in a given CPV category",
@@ -2792,7 +2792,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:legislation-uk",
-      "displayName": "legislation.gov.uk — akty prawne Wielkiej Brytanii",
+      "displayName": "legislation.gov.uk: akty prawne Wielkiej Brytanii",
       "type": "application/xml",
       "jurisdiction": "GB",
       "url": "https://www.legislation.gov.uk/developer",
@@ -2815,7 +2815,7 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "legislation.gov.uk — UK legislation",
+        "displayName": "legislation.gov.uk: UK legislation",
         "description": "Full text and metadata of UK legislation (legislation.gov.uk) as CLML XML plus Atom feeds. Run by The National Archives. No key required.",
         "representativeQueries": [
           "fetch the full text of an Act by type, year and number (e.g. ukpga/2015/26)",
@@ -2826,7 +2826,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:base-adresse-nationale",
-      "displayName": "Base Adresse Nationale (BAN) — geokoder Géoplateforme (IGN)",
+      "displayName": "Base Adresse Nationale (BAN): geokoder Géoplateforme (IGN)",
       "type": "application/json",
       "jurisdiction": "FR",
       "url": "https://adresse.data.gouv.fr/",
@@ -2844,11 +2844,11 @@
       "metadata": {
         "auth": "brak",
         "format": "REST/GeoJSON",
-        "instytucja": "IGN — Krajowy Instytut Informacji Geograficznej i Leśnej (Géoplateforme)"
+        "instytucja": "IGN: Krajowy Instytut Informacji Geograficznej i Leśnej (Géoplateforme)"
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "Base Adresse Nationale (BAN) — Géoplateforme geocoder (IGN)",
+        "displayName": "Base Adresse Nationale (BAN): Géoplateforme geocoder (IGN)",
         "description": "Official Géoplateforme (IGN) geocoding API built on the Base Adresse Nationale. Converts French addresses to coordinates and returns GeoJSON. No key required.",
         "representativeQueries": [
           "find the geographic coordinates for a French address",
@@ -2858,11 +2858,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:us-census-geocoder",
-      "displayName": "US Census Geocoder — geokoder adresów USA",
+      "displayName": "US Census Geocoder: geokoder adresów USA",
       "type": "application/json",
       "jurisdiction": "US",
       "url": "https://www.census.gov/data/developers/data-sets/Geocoding-services.html",
-      "description": "Oficjalny geokoder adresów USA (U.S. Census Bureau) — zamienia adres na współrzędne i identyfikatory geografii spisowej: stan, hrabstwo, tract, block. REST/JSON, bez klucza.",
+      "description": "Oficjalny geokoder adresów USA (U.S. Census Bureau). Zamienia adres na współrzędne i identyfikatory geografii spisowej: stan, hrabstwo, tract, block. REST/JSON, bez klucza.",
       "tags": [
         "dane-przestrzenne",
         "otwarte-dane",
@@ -2880,8 +2880,8 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "US Census Geocoder — U.S. address geocoder",
-        "description": "Official U.S. address geocoder (U.S. Census Bureau) — turns an address into coordinates and census geography IDs: state, county, tract, block. REST/JSON, no key.",
+        "displayName": "US Census Geocoder: U.S. address geocoder",
+        "description": "Official U.S. address geocoder (U.S. Census Bureau). Turns an address into coordinates and census geography IDs: state, county, tract, block. REST/JSON, no key.",
         "representativeQueries": [
           "convert a U.S. address to geographic coordinates",
           "find the census state, county and tract for a U.S. address"
@@ -2890,7 +2890,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:data-public-lu",
-      "displayName": "data.public.lu — luksemburski portal otwartych danych",
+      "displayName": "data.public.lu: luksemburski portal otwartych danych",
       "type": "application/json",
       "jurisdiction": "LU",
       "url": "https://data.public.lu/en/",
@@ -2911,7 +2911,7 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "data.public.lu — Luxembourg's open data portal",
+        "displayName": "data.public.lu: Luxembourg's open data portal",
         "description": "Luxembourg's national open-data portal (data.public.lu), built on udata. 3,000+ datasets, REST/JSON. No key required. Try it live.",
         "representativeQueries": [
           "find Luxembourg datasets about the national budget",
@@ -2921,11 +2921,11 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:dados-gov-pt",
-      "displayName": "Otwarte Dane — dados.gov.pt",
+      "displayName": "Otwarte Dane: dados.gov.pt",
       "type": "application/json",
       "jurisdiction": "PT",
       "url": "https://dados.gov.pt/api/1/",
-      "description": "Oficjalne REST API portalu otwartych danych Portugalii (dados.gov.pt, platforma udata) — metadane tysięcy zbiorów danych administracji publicznej. Bez klucza.",
+      "description": "Oficjalne REST API portalu otwartych danych Portugalii (dados.gov.pt, platforma udata): metadane tysięcy zbiorów danych administracji publicznej. Bez klucza.",
       "tags": [
         "otwarte-dane",
         "bezplatne",
@@ -2942,8 +2942,8 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "Open Data — dados.gov.pt",
-        "description": "Official REST API of Portugal's open-data portal (dados.gov.pt, udata platform) — metadata for thousands of public-sector datasets. No key required.",
+        "displayName": "Open Data: dados.gov.pt",
+        "description": "Official REST API of Portugal's open-data portal (dados.gov.pt, udata platform): metadata for thousands of public-sector datasets. No key required.",
         "representativeQueries": [
           "find datasets about the environment in Portugal",
           "search open data published by a given public body"
@@ -2952,7 +2952,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:uspto-tsdr",
-      "displayName": "USPTO TSDR — znaki towarowe USA",
+      "displayName": "USPTO TSDR: znaki towarowe USA",
       "type": "application/json",
       "jurisdiction": "US",
       "url": "https://data.uspto.gov/apis/tsdr",
@@ -2974,7 +2974,7 @@
       },
       "updatedAt": "2026-09-09",
       "en": {
-        "displayName": "USPTO TSDR — US trademark status & documents",
+        "displayName": "USPTO TSDR: US trademark status & documents",
         "description": "Official USPTO REST API (TSDR) for U.S. trademark case status, prosecution history and documents by serial or registration number. Free API key required.",
         "representativeQueries": [
           "what is the status of the U.S. trademark with serial number 78787878",
