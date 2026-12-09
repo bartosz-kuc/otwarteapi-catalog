@@ -307,35 +307,35 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:warszawa-otwarte-dane",
-      "displayName": "Otwarte dane po warszawsku: api.um.warszawa.pl",
+      "displayName": "Otwarte dane Warszawy: dane.um.warszawa.pl",
       "type": "application/json",
       "jurisdiction": "PL",
-      "url": "https://api.um.warszawa.pl/",
-      "description": "Dane miejskie Warszawy w czasie rzeczywistym: pozycje autobusów i tramwajów, parkingi P+R, stacje rowerów miejskich, jakość powietrza. Wymaga bezpłatnej rejestracji i klucza.",
+      "url": "https://dane.um.warszawa.pl/",
+      "description": "Otwarte dane miasta Warszawy, m.in. położenie autobusów i tramwajów w czasie rzeczywistym (aktualizacja co 10 s) i jakość powietrza. API wymaga klucza, który generuje się od ręki po podaniu nicku, bez zakładania konta. Następca serwisu api.um.warszawa.pl.",
       "tags": [
         "dane-miejskie",
         "transport",
         "wymaga-klucza"
       ],
       "representativeQueries": [
-        "gdzie jest wolne miejsce na parkingu P+R w Warszawie",
+        "gdzie teraz jest autobus danej linii w Warszawie",
         "pozycja tramwaju na żywo"
       ],
       "metadata": {
-        "auth": "klucz (bezpłatna rejestracja)",
-        "access": "registration",
+        "auth": "klucz od ręki po podaniu nicku (bez konta)",
+        "access": "email-key",
         "format": "REST/JSON",
         "zasieg": "Warszawa"
       },
-      "updatedAt": "2026-07-18",
+      "updatedAt": "2026-12-09",
       "en": {
-        "displayName": "Warsaw open data: api.um.warszawa.pl",
-        "description": "Real-time Warsaw city data: bus and tram positions, Park&Ride occupancy, city bike stations, air quality. Requires free registration and a key.",
+        "displayName": "Warsaw open data: dane.um.warszawa.pl",
+        "description": "Open data from the City of Warsaw, including real-time bus and tram positions (updated every 10 s) and air quality. The API needs a key, generated instantly from a nickname, with no account. Successor to api.um.warszawa.pl.",
         "representativeQueries": [
-          "where's a free spot in a Park&Ride in Warsaw",
+          "where is a given Warsaw bus line right now",
           "live tram position"
         ],
-        "authLabel": "key (free registration)"
+        "authLabel": "instant key from a nickname (no account)"
       }
     },
     {
@@ -376,7 +376,7 @@
       "type": "application/mcp-server+json",
       "jurisdiction": "PL",
       "url": "https://skanfirmy.pl/mcp",
-      "description": "Bezstanowy serwer MCP (JSON-RPC 2.0 przez Streamable HTTP) z 9 narzędziami do weryfikacji polskich firm: status VAT, zbiorcze sprawdzenie listy do 30 NIP-ów, rejestr REGON (GUS, obejmuje też JDG), dane z KRS, rachunek bankowy na Białej Liście, mikrorachunek podatkowy, kody PKD 2025, odsetki ustawowe/handlowe, przeszukiwanie katalogu otwarteAPI. Łączy dane z Wykazu VAT (MF), KRS (MS) i GUS w jednym wywołaniu. Bez klucza. Dostępne też jako zwykłe REST GET: skanfirmy.pl/nip/{numer}, skanfirmy.pl/regon/{numer} i skanfirmy.pl/vies/{kraj}/{numer}.",
+      "description": "Bezstanowy serwer MCP (JSON-RPC 2.0 przez Streamable HTTP) z 14 narzędziami. 9 weryfikuje polskie firmy bez klucza: status VAT i dane z KRS, zbiorcze sprawdzenie listy do 30 NIP-ów, rejestr REGON (GUS, obejmuje też JDG), numer VAT UE w VIES, rachunek bankowy na Białej Liście, mikrorachunek podatkowy, kody PKD 2025, odsetki ustawowe/handlowe, przeszukiwanie katalogu otwarteAPI. Łączy dane z Wykazu VAT (MF), KRS (MS) i GUS w jednym wywołaniu. 5 narzędzi do monitoringu zmian w Wykazie VAT (obserwowane NIP-y, zmiany od wskazanej daty, webhook) wymaga bezpłatnego klucza API skanfirmy. Dostępne też jako zwykłe REST GET: skanfirmy.pl/nip/{numer}, skanfirmy.pl/regon/{numer} i skanfirmy.pl/vies/{kraj}/{numer}.",
       "tags": [
         "firmy",
         "rejestr-publiczny",
@@ -395,12 +395,12 @@
         "auth": "brak",
         "access": "none",
         "protokol": "MCP 2025-06-18, JSON-RPC 2.0",
-        "narzedzia": 9
+        "narzedzia": 14
       },
-      "updatedAt": "2026-08-03",
+      "updatedAt": "2026-12-09",
       "en": {
         "displayName": "skanfirmy.pl: MCP server for company verification",
-        "description": "Stateless MCP server (JSON-RPC 2.0 over Streamable HTTP) with 9 tools to verify Polish companies: VAT status, bulk lookup of up to 30 tax IDs in one call, REGON register (GUS, sole traders too), KRS data, White List bank account, tax micro-account, 2025 PKD codes, statutory/commercial interest, otwarteAPI catalog search. Combines data from the VAT Register (Ministry of Finance), KRS (Ministry of Justice) and GUS in one call. No key required. Also available as plain REST GET: skanfirmy.pl/nip/{number}, skanfirmy.pl/regon/{number} and skanfirmy.pl/vies/{country}/{number}.",
+        "description": "Stateless MCP server (JSON-RPC 2.0 over Streamable HTTP) with 14 tools. 9 verify Polish companies with no key: VAT status and KRS data, bulk lookup of up to 30 tax IDs in one call, REGON register (GUS, sole traders too), EU VAT number in VIES, White List bank account, tax micro-account, 2025 PKD codes, statutory/commercial interest, otwarteAPI catalog search. Combines data from the VAT Register (Ministry of Finance), KRS (Ministry of Justice) and GUS in one call. 5 tools for monitoring changes on the VAT Register (watched tax IDs, changes since a date, webhook) need a free skanfirmy API key. Also available as plain REST GET: skanfirmy.pl/nip/{number}, skanfirmy.pl/regon/{number} and skanfirmy.pl/vies/{country}/{number}.",
         "representativeQueries": [
           "check a counterparty's tax ID",
           "bulk check a list of many Polish tax IDs at once",
@@ -1570,7 +1570,7 @@
       "type": "application/json",
       "jurisdiction": "IE",
       "url": "https://services.cro.ie/",
-      "description": "Oficjalny rejestr irlandzkich spółek (Companies Registration Office), udostępniany przez CRO OpenServices. Dane po numerze spółki. Wymaga darmowej rejestracji.",
+      "description": "Oficjalny rejestr irlandzkich spółek (Companies Registration Office), udostępniany przez CRO OpenServices. Dane po numerze spółki. Bezpłatne, ale wymaga rejestracji i podpisania warunków korzystania (skan odsyła się mailem do CRO).",
       "tags": [
         "firmy",
         "rejestr-publiczny",
@@ -1582,20 +1582,20 @@
         "check an Irish company by CRO number"
       ],
       "metadata": {
-        "auth": "rejestracja",
+        "auth": "rejestracja + podpisane warunki",
         "access": "formal",
         "format": "REST/JSON",
         "instytucja": "CRO (Companies Registration Office)"
       },
-      "updatedAt": "2026-08-14",
+      "updatedAt": "2026-12-09",
       "en": {
         "displayName": "CRO: Irish company register (OpenServices)",
-        "description": "Ireland's official company register (Companies Registration Office), exposed via CRO OpenServices. Data by company number. Requires free registration.",
+        "description": "Ireland's official company register (Companies Registration Office), exposed via CRO OpenServices. Data by company number. Free, but requires registration and a signed copy of the terms of use (scanned and emailed to CRO).",
         "representativeQueries": [
           "wyszukaj irlandzką firmę po nazwie",
           "search an Irish company by name"
         ],
-        "authLabel": "registration"
+        "authLabel": "registration + signed terms"
       }
     },
     {
