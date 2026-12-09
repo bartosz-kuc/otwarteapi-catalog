@@ -30,6 +30,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Ministerstwo Finansów"
       },
@@ -62,6 +63,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Ministerstwo Sprawiedliwości"
       },
@@ -94,6 +96,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Komisja Europejska"
       },
@@ -123,6 +126,7 @@
       ],
       "metadata": {
         "auth": "klucz JWT (rejestracja mailowa)",
+        "access": "registration",
         "format": "REST/JSON"
       },
       "updatedAt": "2026-07-18",
@@ -154,6 +158,7 @@
       ],
       "metadata": {
         "auth": "USER_KEY (bezpłatny, na wniosek mailowy)",
+        "access": "email-key",
         "format": "SOAP/XML",
         "instytucja": "GUS"
       },
@@ -186,6 +191,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON+XML",
         "instytucja": "Narodowy Bank Polski"
       },
@@ -209,7 +215,8 @@
       "tags": [
         "dane-statystyczne",
         "otwarte-dane",
-        "bezplatne"
+        "bezplatne",
+        "bez-klucza"
       ],
       "representativeQueries": [
         "ile mieszkańców ma dana gmina według GUS",
@@ -217,10 +224,11 @@
       ],
       "metadata": {
         "auth": "brak (opcjonalny klucz X-ClientId)",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "GUS"
       },
-      "updatedAt": "2026-07-18",
+      "updatedAt": "2026-12-09",
       "en": {
         "displayName": "Local Data Bank (BDL), GUS API",
         "description": "Poland's largest statistical database (economy, society, environment) broken down by territory. REST, JSON/XML/JSONAPI. No key required, optional X-ClientId header for higher limits.",
@@ -250,6 +258,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Kancelaria Prezesa Rady Ministrów"
       },
@@ -282,6 +291,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON+XML+CSV",
         "instytucja": "IMGW-PIB"
       },
@@ -313,6 +323,7 @@
       ],
       "metadata": {
         "auth": "klucz (bezpłatna rejestracja)",
+        "access": "registration",
         "format": "REST/JSON",
         "zasieg": "Warszawa"
       },
@@ -345,6 +356,7 @@
       ],
       "metadata": {
         "auth": "OAuth2 Client Credentials + formalna procedura dostępu",
+        "access": "formal",
         "format": "REST/JSON",
         "instytucja": "Urząd Zamówień Publicznych"
       },
@@ -381,6 +393,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "protokol": "MCP 2025-06-18, JSON-RPC 2.0",
         "narzedzia": 9
       },
@@ -416,6 +429,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/SDMX (JSON/XML/CSV)",
         "instytucja": "Europejski Bank Centralny"
       },
@@ -448,6 +462,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/SDMX (JSON/CSV/XML)",
         "instytucja": "Eurostat / Komisja Europejska"
       },
@@ -480,6 +495,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "SPARQL/REST (RDF)",
         "limit": "5 równoległych zapytań, timeout 60s",
         "instytucja": "Urząd Publikacji Unii Europejskiej"
@@ -513,6 +529,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST Search API + SPARQL",
         "instytucja": "Komisja Europejska"
       },
@@ -545,6 +562,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Statistisches Bundesamt (Destatis)"
       },
@@ -576,6 +594,7 @@
       ],
       "metadata": {
         "auth": "OAuth2 (bezpłatna rejestracja), limit 30/min",
+        "access": "registration",
         "format": "REST/JSON",
         "instytucja": "INSEE"
       },
@@ -609,6 +628,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Ministerstwo Finansów Republiki Czeskiej"
       },
@@ -641,6 +661,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "OData (JSON)",
         "instytucja": "Centraal Bureau voor de Statistiek (CBS)"
       },
@@ -673,6 +694,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Instituto Nacional de Estadística (INE)"
       },
@@ -705,6 +727,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Brønnøysundregistrene"
       },
@@ -737,6 +760,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "PRH (Patentti- ja rekisterihallitus)"
       },
@@ -769,6 +793,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "RIK (Registrite ja Infosüsteemide Keskus)"
       },
@@ -801,6 +826,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "GLEIF"
       },
@@ -833,6 +859,7 @@
       ],
       "metadata": {
         "auth": "brak (wymagany User-Agent)",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "U.S. Securities and Exchange Commission"
       },
@@ -864,6 +891,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON (CKAN)",
         "instytucja": "Rząd Australii"
       },
@@ -895,6 +923,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Rząd Singapuru (GovTech)"
       },
@@ -926,6 +955,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON (CKAN)",
         "instytucja": "Rząd Izraela"
       },
@@ -957,6 +987,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON (CKAN)",
         "instytucja": "Rząd Kanady"
       },
@@ -989,6 +1020,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Bank Światowy"
       },
@@ -1021,6 +1053,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Department of Statistics Malaysia (OpenDOSM)"
       },
@@ -1052,6 +1085,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON (CKAN)",
         "instytucja": "Rząd Chile"
       },
@@ -1083,6 +1117,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON (Socrata)",
         "instytucja": "Rząd Kolumbii"
       },
@@ -1115,6 +1150,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "IBGE"
       },
@@ -1147,6 +1183,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "U.S. Office of the Federal Register"
       },
@@ -1179,6 +1216,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "U.S. Department of the Treasury"
       },
@@ -1210,6 +1248,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON (CKAN)",
         "instytucja": "Rząd Hongkongu (OGCIO)"
       },
@@ -1241,6 +1280,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON (CKAN)",
         "instytucja": "Rząd Argentyny"
       },
@@ -1273,6 +1313,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON (CKAN)",
         "instytucja": "Uzņēmumu reģistrs (Łotwa)"
       },
@@ -1305,6 +1346,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "GCIS / MOEA (Tajwan)"
       },
@@ -1337,6 +1379,7 @@
       ],
       "metadata": {
         "auth": "darmowy klucz",
+        "access": "registration",
         "format": "REST/JSON",
         "instytucja": "UK Companies House"
       },
@@ -1370,6 +1413,7 @@
       ],
       "metadata": {
         "auth": "darmowy klucz",
+        "access": "registration",
         "format": "REST/JSON",
         "instytucja": "METI (gBizINFO)"
       },
@@ -1403,6 +1447,7 @@
       ],
       "metadata": {
         "auth": "darmowy klucz",
+        "access": "formal",
         "format": "REST/JSON",
         "instytucja": "NTA (Krajowa Agencja Podatkowa Japonii)"
       },
@@ -1436,6 +1481,7 @@
       ],
       "metadata": {
         "auth": "darmowy klucz",
+        "access": "formal",
         "format": "REST/JSON",
         "instytucja": "MBIE (Nowa Zelandia)"
       },
@@ -1469,6 +1515,7 @@
       ],
       "metadata": {
         "auth": "darmowy klucz",
+        "access": "email-key",
         "format": "REST/JSON",
         "instytucja": "Australian Business Register (ABR)"
       },
@@ -1502,6 +1549,7 @@
       ],
       "metadata": {
         "auth": "rejestracja",
+        "access": "registration",
         "format": "REST/JSON",
         "instytucja": "KVK (Kamer van Koophandel)"
       },
@@ -1535,6 +1583,7 @@
       ],
       "metadata": {
         "auth": "rejestracja",
+        "access": "formal",
         "format": "REST/JSON",
         "instytucja": "CRO (Companies Registration Office)"
       },
@@ -1568,6 +1617,7 @@
       ],
       "metadata": {
         "auth": "rejestracja",
+        "access": "formal",
         "format": "REST/JSON",
         "instytucja": "Erhvervsstyrelsen (Dania)"
       },
@@ -1588,7 +1638,7 @@
       "type": "application/json",
       "jurisdiction": "CH",
       "url": "https://www.zefix.admin.ch/",
-      "description": "Oficjalny szwajcarski centralny indeks firm (Zefix), łączący kantonalne rejestry handlowe. API PublicREST zwraca dane po numerze IDE/UID lub nazwie. Wymaga bezpłatnego konta.",
+      "description": "Oficjalny szwajcarski centralny indeks firm (Zefix), łączący kantonalne rejestry handlowe. API PublicREST zwraca dane po numerze IDE/UID lub nazwie. Dostęp na prośbę wysłaną mailem do Federalnego Urzędu Sprawiedliwości (Basic auth).",
       "tags": [
         "firmy",
         "rejestr-publiczny",
@@ -1600,19 +1650,20 @@
         "check a Swiss company by IDE/UID number"
       ],
       "metadata": {
-        "auth": "rejestracja",
+        "auth": "na wniosek mailowy (Basic auth)",
+        "access": "email-key",
         "format": "REST/JSON",
         "instytucja": "Zefix (Szwajcaria)"
       },
-      "updatedAt": "2026-08-14",
+      "updatedAt": "2026-12-09",
       "en": {
         "displayName": "Zefix: Swiss central business index",
-        "description": "Switzerland's official central business index (Zefix), linking the cantonal commercial registers. The PublicREST API returns data by IDE/UID number or name. Requires a free account.",
+        "description": "Switzerland's official central business index (Zefix), linking the cantonal commercial registers. The PublicREST API returns data by IDE/UID number or name. Access on request by email to the Federal Office of Justice (Basic auth).",
         "representativeQueries": [
           "wyszukaj szwajcarski podmiot po nazwie w Zefix",
           "search a Swiss entity by name in Zefix"
         ],
-        "authLabel": "registration"
+        "authLabel": "on request by email (Basic auth)"
       }
     },
     {
@@ -1633,6 +1684,7 @@
       ],
       "metadata": {
         "auth": "darmowy klucz",
+        "access": "registration",
         "format": "REST/JSON",
         "instytucja": "Rząd Indii"
       },
@@ -1665,6 +1717,7 @@
       ],
       "metadata": {
         "auth": "darmowy klucz",
+        "access": "registration",
         "format": "REST/JSON",
         "instytucja": "Rząd Korei Południowej"
       },
@@ -1697,6 +1750,7 @@
       ],
       "metadata": {
         "auth": "darmowy klucz",
+        "access": "email-key",
         "format": "REST/JSON",
         "instytucja": "U.S. Census Bureau"
       },
@@ -1730,6 +1784,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Agencia Estatal BOE (Hiszpania)"
       },
@@ -1762,6 +1817,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Štatistický úrad SR (Słowacja)"
       },
@@ -1794,6 +1850,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Registrų centras (Litwa)"
       },
@@ -1826,6 +1883,7 @@
       ],
       "metadata": {
         "auth": "darmowy klucz",
+        "access": "registration",
         "format": "REST/JSON",
         "instytucja": "Federal Reserve Bank of St. Louis (USA)"
       },
@@ -1859,6 +1917,7 @@
       ],
       "metadata": {
         "auth": "rejestracja",
+        "access": "registration",
         "format": "REST/JSON",
         "instytucja": "AJPES (Słowenia)"
       },
@@ -1893,6 +1952,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "CKAN · XML",
         "instytucja": "Ministerstwo Sprawiedliwości (Ukraina)"
       },
@@ -1925,6 +1985,7 @@
       ],
       "metadata": {
         "auth": "OAuth2",
+        "access": "registration",
         "format": "REST/JSON",
         "instytucja": "Bolagsverket (Szwecja)"
       },
@@ -1959,6 +2020,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "BrasilAPI (projekt społecznościowy), dane z rejestru CNPJ Receita Federal (brazylijski urząd skarbowy)"
       },
@@ -1992,6 +2054,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Corporations Canada (kanadyjski federalny rejestr spółek)"
       },
@@ -2026,6 +2089,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON (Socrata)",
         "instytucja": "New York State Department of State, Wydział Korporacji (Division of Corporations)"
       },
@@ -2060,6 +2124,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON (Socrata)",
         "instytucja": "Sekretarz Stanu Kolorado (Departament Stanu Kolorado)"
       },
@@ -2094,6 +2159,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON (Socrata)",
         "instytucja": "Sekretarz Stanu Connecticut (Wydział Usług dla Przedsiębiorstw)"
       },
@@ -2127,6 +2193,7 @@
       ],
       "metadata": {
         "auth": "OAuth2 (bezpłatny)",
+        "access": "registration",
         "format": "REST/JSON",
         "instytucja": "Ministerstwo Sprawiedliwości, Administracji i Transformacji Cyfrowej Republiki Chorwacji"
       },
@@ -2162,6 +2229,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "XML",
         "instytucja": "Rada Bezpieczeństwa Organizacji Narodów Zjednoczonych"
       },
@@ -2197,6 +2265,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "XML / CSV",
         "instytucja": "Komisja Europejska, Dyrekcja Generalna ds. Stabilności Finansowej, Usług Finansowych i Unii Rynków Kapitałowych (DG FISMA)"
       },
@@ -2231,6 +2300,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "SDMX (XML/JSON/CSV)",
         "instytucja": "Deutsche Bundesbank (niemiecki bank centralny)"
       },
@@ -2263,6 +2333,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Szwajcarski Bank Narodowy (SNB)"
       },
@@ -2295,6 +2366,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Sveriges Riksbank (szwedzki bank centralny)"
       },
@@ -2327,6 +2399,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "CSV",
         "instytucja": "Bank Anglii"
       },
@@ -2359,6 +2432,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/SDMX (JSON/XML/CSV)",
         "instytucja": "Organizacja Współpracy Gospodarczej i Rozwoju (OECD)"
       },
@@ -2391,6 +2465,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "SDMX-ML / JSON",
         "instytucja": "Bank Rozrachunków Międzynarodowych (BIS)"
       },
@@ -2423,6 +2498,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "OData JSON",
         "instytucja": "Światowa Organizacja Zdrowia (WHO)"
       },
@@ -2455,6 +2531,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Instytut Statystyczny UNESCO (UIS)"
       },
@@ -2487,6 +2564,7 @@
       ],
       "metadata": {
         "auth": "brak (wersja preview; pełne API = bezpłatny klucz)",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Organizacja Narodów Zjednoczonych (UN Comtrade)"
       },
@@ -2519,6 +2597,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Office for National Statistics (ONS)"
       },
@@ -2551,6 +2630,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Statistics Canada / Statistique Canada"
       },
@@ -2583,6 +2663,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "SDMX-ML / JSON / CSV",
         "instytucja": "Australijskie Biuro Statystyczne (ABS)"
       },
@@ -2615,6 +2696,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON-stat 2.0",
         "instytucja": "Centralny Urząd Statystyczny (CSO), Irlandia"
       },
@@ -2647,6 +2729,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "JSON / CSV / PX",
         "instytucja": "Danmarks Statistik"
       },
@@ -2679,6 +2762,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "PX-JSON (JSON-stat)",
         "instytucja": "Statistiska centralbyrån (SCB)"
       },
@@ -2712,6 +2796,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Ministerstwo Statystyki i Realizacji Programów (MoSPI), Rząd Indii"
       },
@@ -2745,6 +2830,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "JSON (OCDS 1.1)",
         "instytucja": "Rząd Wielkiej Brytanii (Cabinet Office)"
       },
@@ -2777,6 +2863,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Urząd Publikacji Unii Europejskiej"
       },
@@ -2810,6 +2897,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "XML (CLML)",
         "instytucja": "The National Archives (brytyjskie archiwum państwowe)"
       },
@@ -2843,6 +2931,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/GeoJSON",
         "instytucja": "IGN: Krajowy Instytut Informacji Geograficznej i Leśnej (Géoplateforme)"
       },
@@ -2875,6 +2964,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "U.S. Census Bureau"
       },
@@ -2906,6 +2996,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON (udata)",
         "instytucja": "Rząd Luksemburga"
       },
@@ -2937,6 +3028,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "REST/JSON (udata)",
         "instytucja": "Agencja ds. Reformy Technologicznej Państwa (ARTE)"
       },
@@ -2969,6 +3061,7 @@
       ],
       "metadata": {
         "auth": "klucz API (bezpłatny)",
+        "access": "registration",
         "format": "REST/JSON",
         "instytucja": "Urząd Patentów i Znaków Towarowych Stanów Zjednoczonych (USPTO)"
       },
@@ -3004,6 +3097,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "SOAP/XML",
         "instytucja": "Finanční správa (Czechy)"
       },
@@ -3039,6 +3133,7 @@
       ],
       "metadata": {
         "auth": "brak",
+        "access": "none",
         "format": "XML (ZIP)",
         "instytucja": "Finančná správa SR (Słowacja)"
       },
