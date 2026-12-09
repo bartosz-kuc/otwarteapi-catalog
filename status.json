@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T13:06:43Z",
+ "generatedAt": "2026-12-09T14:20:45Z",
  "catalog": "https://otwarteapi.pl/.well-known/ai-catalog.json",
  "method": "One GET request per entry to its url from a GitHub Actions runner. responded = HTTP 2xx, 3xx, 401, 403, 405 or 429. This says the host answered, not that the API returns correct data; a failed check can also mean the publisher blocks cloud servers.",
  "summary": {
@@ -9,7 +9,7 @@
  "entries": {
   "abn-lookup": {
    "url": "https://abr.business.gov.au/Tools/WebServices",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -17,7 +17,7 @@
   },
   "abs-australia": {
    "url": "https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -25,7 +25,7 @@
   },
   "ajpes-prs-si": {
    "url": "https://www.ajpes.si/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -33,7 +33,7 @@
   },
   "ares": {
    "url": "https://ares.gov.cz/stranky/vyvojar-info",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -41,7 +41,7 @@
   },
   "bank-of-england": {
    "url": "https://www.bankofengland.co.uk/boeapps/database/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -49,7 +49,7 @@
   },
   "base-adresse-nationale": {
    "url": "https://adresse.data.gouv.fr/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -57,7 +57,7 @@
   },
   "bis-stats": {
    "url": "https://data.bis.org/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -65,7 +65,7 @@
   },
   "bolagsverket-se": {
    "url": "https://bolagsverket.se/apierochoppnadata",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -73,7 +73,7 @@
   },
   "borme-es": {
    "url": "https://www.boe.es/datosabiertos/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -81,7 +81,7 @@
   },
   "brasilapi-cnpj": {
    "url": "https://brasilapi.com.br/docs",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -89,7 +89,7 @@
   },
   "brreg-enhetsregisteret": {
    "url": "https://data.brreg.no/enhetsregisteret/api/docs/index.html",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -97,7 +97,7 @@
   },
   "bundesbank": {
    "url": "https://api.statistiken.bundesbank.de/doc/index.html",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -105,7 +105,7 @@
   },
   "cbs-statline": {
    "url": "https://www.cbs.nl/en-gb/our-services/open-data",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -113,7 +113,7 @@
   },
   "ceidg": {
    "url": "https://dane.biznes.gov.pl/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -121,7 +121,7 @@
   },
   "colorado-sos": {
    "url": "https://data.colorado.gov/Business/Business-Entities-in-Colorado/4ykn-tg5h",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -129,7 +129,7 @@
   },
   "companies-house": {
    "url": "https://developer.company-information.service.gov.uk/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -137,7 +137,7 @@
   },
   "connecticut-sos": {
    "url": "https://data.ct.gov/Business/Connecticut-Business-Registry-Business-Master/n7gp-d28j",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -145,7 +145,7 @@
   },
   "contracts-finder-uk": {
    "url": "https://www.contractsfinder.service.gov.uk/apidocumentation",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -153,7 +153,7 @@
   },
   "corporations-canada": {
    "url": "https://ised-isde.canada.ca/site/corporations-canada/en/accessing-federal-corporation-json-datasets",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -161,7 +161,7 @@
   },
   "cro-ireland": {
    "url": "https://services.cro.ie/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -169,7 +169,7 @@
   },
   "cso-ireland": {
    "url": "https://data.cso.ie/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -177,7 +177,7 @@
   },
   "cvr-denmark": {
    "url": "https://datacvr.virk.dk/artikel/system-til-system-adgang-til-cvr-data",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 403,
    "error": null,
@@ -185,7 +185,7 @@
   },
   "dados-gov-pt": {
    "url": "https://dados.gov.pt/api/1/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -193,7 +193,7 @@
   },
   "dane-gov-pl": {
    "url": "https://api.dane.gov.pl/doc",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -201,7 +201,7 @@
   },
   "data-europa-eu": {
    "url": "https://data.europa.eu/en/which-apis-are-available-and-where-can-i-find-information-about-them",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -209,7 +209,7 @@
   },
   "data-go-kr": {
    "url": "https://www.data.go.kr/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -217,7 +217,7 @@
   },
   "data-gov-au": {
    "url": "https://data.gov.au/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -225,7 +225,7 @@
   },
   "data-gov-hk": {
    "url": "https://data.gov.hk/en/help/api-spec",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -233,7 +233,7 @@
   },
   "data-gov-il": {
    "url": "https://data.gov.il/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 403,
    "error": null,
@@ -241,15 +241,15 @@
   },
   "data-gov-in": {
    "url": "https://data.gov.in/help/how-use-datasets-apis",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": false,
    "httpStatus": null,
-   "error": "ECONNREFUSED",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
    "lastResponded": null
   },
   "data-gov-my": {
    "url": "https://developer.data.gov.my/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -257,7 +257,7 @@
   },
   "data-gov-sg": {
    "url": "https://guide.data.gov.sg/developer-guide/dataset-apis",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -265,7 +265,7 @@
   },
   "data-public-lu": {
    "url": "https://data.public.lu/en/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -273,15 +273,15 @@
   },
   "datos-gob-ar": {
    "url": "https://datos.gob.ar/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": false,
-   "httpStatus": null,
-   "error": "timeout",
+   "httpStatus": 502,
+   "error": null,
    "lastResponded": null
   },
   "datos-gob-cl": {
    "url": "https://datos.gob.cl/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -289,7 +289,7 @@
   },
   "datos-gov-co": {
    "url": "https://www.datos.gov.co/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -297,7 +297,7 @@
   },
   "destatis-genesis": {
    "url": "https://www.destatis.de/EN/Service/OpenData/api-webservice.html",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -305,7 +305,7 @@
   },
   "e-zamowienia": {
    "url": "https://ezamowienia.gov.pl/pl/integracja/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -313,7 +313,7 @@
   },
   "ecb-sdw": {
    "url": "https://data.ecb.europa.eu/help/api/overview",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -321,7 +321,7 @@
   },
   "edr-ua": {
    "url": "https://data.gov.ua/dataset/a1799820-195b-4982-8141-6e84f58103e7",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -329,7 +329,7 @@
   },
   "eu-fsf-sanctions": {
    "url": "https://finance.ec.europa.eu/eu-and-world/sanctions-restrictive-measures/overview-sanctions-and-related-resources_en",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -337,7 +337,7 @@
   },
   "eur-lex": {
    "url": "https://eur-lex.europa.eu/content/help/data-reuse/webservice.html",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 202,
    "error": null,
@@ -345,7 +345,7 @@
   },
   "eurostat": {
    "url": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-introduction",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -353,7 +353,7 @@
   },
   "financna-sprava-sk": {
    "url": "https://www.financnasprava.sk/sk/elektronicke-sluzby/verejne-sluzby/zoznamy/exporty-z-online-informacnych",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -361,7 +361,7 @@
   },
   "fred-us": {
    "url": "https://fred.stlouisfed.org/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -369,7 +369,7 @@
   },
   "gbizinfo": {
    "url": "https://content.info.gbiz.go.jp/api/index.html",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -377,7 +377,7 @@
   },
   "gcis-taiwan": {
    "url": "https://data.gcis.nat.gov.tw/main/index",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -385,7 +385,7 @@
   },
   "gleif-lei": {
    "url": "https://www.gleif.org/en/lei-data/gleif-api",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -393,7 +393,7 @@
   },
   "gus-bdl": {
    "url": "https://api.stat.gov.pl/Home/BdlApi",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -401,7 +401,7 @@
   },
   "gus-regon": {
    "url": "https://api.stat.gov.pl/Home/RegonApi",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -409,7 +409,7 @@
   },
   "houjin-bangou": {
    "url": "https://www.houjin-bangou.nta.go.jp/webapi/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -417,7 +417,7 @@
   },
   "ibge": {
    "url": "https://servicodados.ibge.gov.br/api/docs",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 403,
    "error": null,
@@ -425,7 +425,7 @@
   },
   "imgw": {
    "url": "https://danepubliczne.imgw.pl/apiinfo",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -433,7 +433,7 @@
   },
   "ine-tempus3": {
    "url": "https://www.ine.es/dyngs/DAB/index.htm?cid=1099",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": false,
    "httpStatus": null,
    "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
@@ -441,7 +441,7 @@
   },
   "insee-sirene": {
    "url": "https://portail-api.insee.fr/catalog/api/2ba0e549-5587-3ef1-9082-99cd865de66f",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -449,7 +449,7 @@
   },
   "jar-lt": {
    "url": "https://www.registrucentras.lt/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 403,
    "error": null,
@@ -457,7 +457,7 @@
   },
   "krs": {
    "url": "https://prs.ms.gov.pl/krs/openApi",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -465,7 +465,7 @@
   },
   "kvk": {
    "url": "https://developers.kvk.nl/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -473,7 +473,7 @@
   },
   "legislation-uk": {
    "url": "https://www.legislation.gov.uk/developer",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -481,7 +481,7 @@
   },
   "mospi-india": {
    "url": "https://esankhyiki.mospi.gov.in/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -489,7 +489,7 @@
   },
   "nbp-kursy": {
    "url": "https://api.nbp.pl/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -497,7 +497,7 @@
   },
   "ny-dos": {
    "url": "https://data.ny.gov/Economic-Development/Active-Corporations-Beginning-1800/n9v6-gdp6",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -505,7 +505,7 @@
   },
   "nzbn": {
    "url": "https://portal.api.business.govt.nz/api/nzbn",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -513,7 +513,7 @@
   },
   "oecd-sdmx": {
    "url": "https://data-explorer.oecd.org/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -521,7 +521,7 @@
   },
   "ons-uk": {
    "url": "https://developer.ons.gov.uk/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -529,7 +529,7 @@
   },
   "open-canada": {
    "url": "https://open.canada.ca/en/access-our-application-programming-interface-api",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -537,7 +537,7 @@
   },
   "prh-ytj": {
    "url": "https://avoindata.prh.fi/ytj_en.html",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -545,7 +545,7 @@
   },
   "registr-dph-cz": {
    "url": "https://adisspr.mfcr.cz/pmd/dokumentace/webove-sluzby-spolehlivost-platcu",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -553,7 +553,7 @@
   },
   "rik-ariregister": {
    "url": "https://avaandmed.ariregister.rik.ee/en",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -561,7 +561,7 @@
   },
   "riksbank-swea": {
    "url": "https://www.riksbank.se/en-gb/statistics/interest-rates-and-exchange-rates/retrieving-interest-rates-and-exchange-rates-via-api/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -569,7 +569,7 @@
   },
   "rpo-sk": {
    "url": "https://www.statistics.sk/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 403,
    "error": null,
@@ -577,7 +577,7 @@
   },
   "scb-sweden": {
    "url": "https://www.scb.se/en/services/open-data-api/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -585,7 +585,7 @@
   },
   "sec-edgar": {
    "url": "https://www.sec.gov/edgar/sec-api-documentation",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 403,
    "error": null,
@@ -593,7 +593,7 @@
   },
   "skanfirmy": {
    "url": "https://skanfirmy.pl/mcp",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 405,
    "error": null,
@@ -601,7 +601,7 @@
   },
   "snb": {
    "url": "https://data.snb.ch/en",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -609,7 +609,7 @@
   },
   "statbank-dk": {
    "url": "https://www.dst.dk/en/Statistik/hjaelp-til-statistikbanken/api",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -617,7 +617,7 @@
   },
   "statcan": {
    "url": "https://www.statcan.gc.ca/en/developers/wds",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -625,7 +625,7 @@
   },
   "sudreg-hr": {
    "url": "https://data.gov.hr/ckan/en/dataset/sudski-registar",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -633,7 +633,7 @@
   },
   "ted-europa": {
    "url": "https://docs.ted.europa.eu/api/latest/index.html",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -641,7 +641,7 @@
   },
   "un-comtrade": {
    "url": "https://uncomtrade.org/docs/un-comtrade-api/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -649,7 +649,7 @@
   },
   "un-sanctions": {
    "url": "https://www.un.org/securitycouncil/content/un-sc-consolidated-list",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 202,
    "error": null,
@@ -657,7 +657,7 @@
   },
   "unesco-uis": {
    "url": "https://databrowser.uis.unesco.org/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -665,7 +665,7 @@
   },
   "us-census": {
    "url": "https://www.census.gov/data/developers/data-sets.html",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -673,7 +673,7 @@
   },
   "us-census-geocoder": {
    "url": "https://www.census.gov/data/developers/data-sets/Geocoding-services.html",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -681,7 +681,7 @@
   },
   "us-federal-register": {
    "url": "https://www.federalregister.gov/developers/documentation/api/v1",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -689,7 +689,7 @@
   },
   "usaspending": {
    "url": "https://api.usaspending.gov/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -697,7 +697,7 @@
   },
   "uspto-tsdr": {
    "url": "https://data.uspto.gov/apis/tsdr",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -705,7 +705,7 @@
   },
   "uznemumu-registrs": {
    "url": "https://data.gov.lv/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -713,15 +713,15 @@
   },
   "vies": {
    "url": "https://ec.europa.eu/taxation_customs/vies/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
    "lastResponded": "2026-12-09"
   },
   "warszawa-otwarte-dane": {
-   "url": "https://api.um.warszawa.pl/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "url": "https://dane.um.warszawa.pl/",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": false,
    "httpStatus": null,
    "error": "UND_ERR_CONNECT_TIMEOUT",
@@ -729,7 +729,7 @@
   },
   "who-gho": {
    "url": "https://www.who.int/data/gho/info/gho-odata-api",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -737,7 +737,7 @@
   },
   "worldbank": {
    "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -745,7 +745,7 @@
   },
   "wykaz-vat": {
    "url": "https://wykazpodatnikowvat.mf.gov.pl/api/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
@@ -753,7 +753,7 @@
   },
   "zefix": {
    "url": "https://www.zefix.admin.ch/",
-   "checkedAt": "2026-12-09T13:06:43Z",
+   "checkedAt": "2026-12-09T14:20:45Z",
    "responded": true,
    "httpStatus": 200,
    "error": null,
