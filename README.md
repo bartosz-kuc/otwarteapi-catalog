@@ -13,6 +13,17 @@ wymagany klucz/autoryzację, jurysdykcję (kod kraju, `EU` lub `INT`), tagi i
 przykładowe zapytania. Ten sam plik serwuje sama strona pod
 [otwarteapi.pl/.well-known/ai-catalog.json](https://otwarteapi.pl/.well-known/ai-catalog.json).
 
+## Codzienne sprawdzenie
+
+Raz dziennie GitHub Actions (`.github/workflows/status.yml`, skrypt
+`scripts/check-status.mjs`) wysyła jedno zapytanie GET pod adres `url` każdego
+wpisu z katalogu na otwarteapi.pl i zapisuje wynik w `status.json` na gałęzi
+[`status`](https://github.com/bartosz-kuc/otwarteapi-catalog/tree/status).
+To samo widać na [otwarteapi.pl/status](https://otwarteapi.pl/status).
+Sprawdzenie mówi tylko, że serwer odpowiedział, a nie że API zwraca poprawne
+dane. Część wydawców blokuje zapytania z serwerów w chmurze, więc brak
+odpowiedzi nie oznacza awarii.
+
 ## Kto to prowadzi
 
 Bartosz Kuć (ten sam autor co [skanfirmy.pl](https://skanfirmy.pl)),

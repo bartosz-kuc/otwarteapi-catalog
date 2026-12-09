@@ -1,0 +1,62 @@
+name: Daily status check
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * *" # every day 04:17 UTC
+
+permissions:
+  contents: read
+
+concurrency:
+  group: status
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # pushes status.json to the `status` branch only
+      actions: write # re-enables this workflow so the 60-day inactivity rule does not stop it
+    steps:
+      - name: Checkout main (script)
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Checkout status branch (previous result)
+        uses: actions/checkout@v7
+        with:
+          ref: status
+          path: status-branch
+        continue-on-error: true
+      - name: Run the check
+        run: node scripts/check-status.mjs "$( [ -f status-branch/status.json ] && echo status-branch/status.json )" status.json
+      - name: Publish to the status branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          mkdir -p publish && cd publish
+          git init -q -b status
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" status >/dev/null 2>&1; then
+            git fetch -q --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" status
+            git checkout -q -B status FETCH_HEAD
+          fi
+          cp ../status.json status.json
+          cat > README.md <<'MD'
+          # status branch
+
+          Written once a day by `.github/workflows/status.yml` on `main`. `status.json` says, for every
+          otwarteAPI.pl catalog entry, whether its `url` answered an automated GET request from a GitHub
+          runner. See `scripts/check-status.mjs` on `main` for what "answered" means.
+          MD
+          git add status.json README.md
+          git commit -q -m "status: $(date -u +%Y-%m-%d)" || { echo "no change"; exit 0; }
+          git push -q "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:status
+      - name: Keep the daily schedule active
+        # GitHub disables scheduled workflows in public repos after 60 days without repository activity.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/status.yml/enable"
