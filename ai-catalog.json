@@ -351,31 +351,30 @@
       "type": "application/json",
       "jurisdiction": "PL",
       "url": "https://ezamowienia.gov.pl/pl/integracja/",
-      "description": "Oficjalne API Urzędu Zamówień Publicznych do pobierania ogłoszeń i planów postępowań o zamówienia publiczne. Wysoki próg wejścia: formalna rejestracja, OAuth2 Client Credentials, wymagany raport z testów integracyjnych.",
+      "description": "Oficjalne API Urzędu Zamówień Publicznych do odczytu krajowych ogłoszeń z Biuletynu Zamówień Publicznych (BZP). Odczyt jest anonimowy i bezpłatny, limit 30 zapytań na minutę z jednego adresu IP. Publikowanie ogłoszeń i planów wymaga testów integracyjnych.",
       "tags": [
         "zamowienia-publiczne",
         "rejestr-publiczny",
-        "wymaga-rejestracji",
-        "oauth2"
+        "bezplatne",
+        "bez-klucza"
       ],
       "representativeQueries": [
         "znajdź aktualne przetargi publiczne w danej kategorii"
       ],
       "metadata": {
-        "auth": "OAuth2 Client Credentials + formalna procedura dostępu",
-        "access": "formal",
+        "auth": "brak",
+        "access": "none",
         "format": "REST/JSON",
         "instytucja": "Urząd Zamówień Publicznych"
       },
-      "updatedAt": "2026-07-18",
+      "updatedAt": "2026-12-12",
       "en": {
         "displayName": "e-Zamówienia Platform: public procurement API",
-        "description": "Official API of Poland's Public Procurement Office for retrieving tender notices and procurement plans. High barrier to entry: formal registration, OAuth2 Client Credentials, an integration test report is required.",
+        "description": "Official API of Poland's Public Procurement Office for reading national tender notices from the Public Procurement Bulletin (BZP). Reading is anonymous and free, limited to 30 requests per minute per IP address. Publishing notices and plans requires integration tests.",
         "institution": "Public Procurement Office (Poland)",
         "representativeQueries": [
           "find current public tenders in a given category"
-        ],
-        "authLabel": "OAuth2 Client Credentials"
+        ]
       }
     },
     {
@@ -561,31 +560,32 @@
       "type": "application/json",
       "jurisdiction": "DE",
       "url": "https://www.destatis.de/EN/Service/OpenData/api-webservice.html",
-      "description": "REST/JSON API niemieckiego Federalnego Urzędu Statystycznego (Destatis) do bazy GENESIS-Online: dane gospodarcze, demograficzne i społeczne Niemiec. Bez klucza, bez rejestracji.",
+      "description": "REST/JSON API niemieckiego Federalnego Urzędu Statystycznego (Destatis) do bazy GENESIS-Online: dane gospodarcze, demograficzne i społeczne Niemiec. Wymaga bezpłatnej rejestracji, zapytania tylko metodą POST.",
       "tags": [
         "dane-statystyczne",
         "otwarte-dane",
         "bezplatne",
-        "bez-klucza"
+        "wymaga-rejestracji"
       ],
       "representativeQueries": [
         "liczba ludności Niemiec według landu",
         "dane gospodarcze Niemiec z GENESIS-Online"
       ],
       "metadata": {
-        "auth": "brak",
-        "access": "none",
+        "auth": "bezpłatna rejestracja",
+        "access": "registration",
         "format": "REST/JSON",
         "instytucja": "Statistisches Bundesamt (Destatis)"
       },
-      "updatedAt": "2026-07-18",
+      "updatedAt": "2026-12-12",
       "en": {
         "displayName": "GENESIS-Online, Federal Statistical Office (Germany)",
-        "description": "REST/JSON API of Germany's Federal Statistical Office (Destatis) for the GENESIS-Online database: Germany's economic, demographic and social data. No key, no registration required.",
+        "description": "REST/JSON API of Germany's Federal Statistical Office (Destatis) for the GENESIS-Online database: Germany's economic, demographic and social data. Requires free registration; requests use POST only.",
         "representativeQueries": [
           "Germany's population by federal state",
           "Germany's economic data from GENESIS-Online"
-        ]
+        ],
+        "authLabel": "free registration"
       }
     },
     {
@@ -594,7 +594,7 @@
       "type": "application/json",
       "jurisdiction": "FR",
       "url": "https://portail-api.insee.fr/catalog/api/2ba0e549-5587-3ef1-9082-99cd865de66f",
-      "description": "Oficjalne API francuskiego rejestru przedsiębiorstw i placówek Sirene (SIREN/SIRET), prowadzonego przez INSEE. Bezpłatne, wymaga rejestracji konta i uwierzytelnienia OAuth2, limit 30 zapytań/min.",
+      "description": "Oficjalne API francuskiego rejestru przedsiębiorstw i placówek Sirene (SIREN/SIRET), prowadzonego przez INSEE. Bezpłatne, wymaga rejestracji konta i klucza API, limit 30 zapytań/min.",
       "tags": [
         "firmy",
         "rejestr-publiczny",
@@ -605,20 +605,20 @@
         "wyszukaj przedsiębiorstwa we Francji po nazwie"
       ],
       "metadata": {
-        "auth": "OAuth2 (bezpłatna rejestracja), limit 30/min",
+        "auth": "klucz API (bezpłatna rejestracja), limit 30/min",
         "access": "registration",
         "format": "REST/JSON",
         "instytucja": "INSEE"
       },
-      "updatedAt": "2026-07-18",
+      "updatedAt": "2026-12-12",
       "en": {
         "displayName": "Sirene API, INSEE (France)",
-        "description": "Official API of France's business and establishment registry Sirene (SIREN/SIRET), run by INSEE. Free, requires account registration and OAuth2 authentication, limit 30 requests/min.",
+        "description": "Official API of France's business and establishment registry Sirene (SIREN/SIRET), run by INSEE. Free, requires account registration and an API key, limit 30 requests/min.",
         "representativeQueries": [
           "check a French company's data by SIREN number",
           "search French businesses by name"
         ],
-        "authLabel": "OAuth2 (free registration), limit 30/min"
+        "authLabel": "API key (free registration), limit 30/min"
       }
     },
     {
@@ -694,7 +694,7 @@
       "type": "application/json",
       "jurisdiction": "ES",
       "url": "https://www.ine.es/dyngs/DAB/index.htm?cid=1099",
-      "description": "REST API hiszpańskiego urzędu statystycznego (INE) do bazy Tempus3: pełna baza oficjalnych statystyk Hiszpanii (demografia, gospodarka, rynek pracy, ceny). Zwraca JSON, bez klucza, otwarty CORS.",
+      "description": "REST API hiszpańskiego urzędu statystycznego (INE) do bazy Tempus3: pełna baza oficjalnych statystyk Hiszpanii (demografia, gospodarka, rynek pracy, ceny). Zwraca JSON, bez klucza.",
       "tags": [
         "dane-statystyczne",
         "otwarte-dane",
@@ -711,10 +711,10 @@
         "format": "REST/JSON",
         "instytucja": "Instituto Nacional de Estadística (INE)"
       },
-      "updatedAt": "2026-07-20",
+      "updatedAt": "2026-12-12",
       "en": {
         "displayName": "INE Tempus3, National Statistics Institute (Spain)",
-        "description": "REST API of Spain's National Statistics Institute (INE) for the Tempus3 database: Spain's full official statistics (demographics, economy, labour market, prices). Returns JSON, no key required, open CORS.",
+        "description": "REST API of Spain's National Statistics Institute (INE) for the Tempus3 database: Spain's full official statistics (demographics, economy, labour market, prices). Returns JSON, no key required.",
         "representativeQueries": [
           "Spain population by year",
           "Spanish economic data from INE"
@@ -883,7 +883,8 @@
         "representativeQueries": [
           "fetch a U.S. public company's filings by CIK number",
           "check a U.S. company's financial data from EDGAR"
-        ]
+        ],
+        "authLabel": "no key (User-Agent required)"
       }
     },
     {
@@ -1399,7 +1400,7 @@
       ],
       "representativeQueries": [
         "sprawdź dane brytyjskiej spółki po numerze Companies House",
-        "check a UK company's data by Companies House number"
+        "wyszukaj brytyjską spółkę po nazwie"
       ],
       "metadata": {
         "auth": "darmowy klucz",
@@ -1412,7 +1413,7 @@
         "displayName": "Companies House: UK company register",
         "description": "The official register of all UK companies (Companies House). Data by company number. Requires a free API key.",
         "representativeQueries": [
-          "wyszukaj brytyjską spółkę po nazwie",
+          "check a UK company's data by Companies House number",
           "search a UK company by name"
         ],
         "authLabel": "free key"
@@ -1433,7 +1434,7 @@
       ],
       "representativeQueries": [
         "sprawdź informacje o japońskiej firmie w gBizINFO",
-        "look up Japanese corporate information in gBizINFO"
+        "pobierz dane firmy po japońskim numerze korporacyjnym"
       ],
       "metadata": {
         "auth": "darmowy klucz",
@@ -1446,7 +1447,7 @@
         "displayName": "gBizINFO: Japanese corporate information",
         "description": "A government register of Japanese corporate information (gBizINFO), run by METI. Data linked to the corporate number. Requires a free token.",
         "representativeQueries": [
-          "pobierz dane firmy po japońskim numerze korporacyjnym",
+          "look up Japanese corporate information in gBizINFO",
           "fetch company data by Japanese corporate number"
         ],
         "authLabel": "free key"
@@ -1467,7 +1468,7 @@
       ],
       "representativeQueries": [
         "sprawdź japoński podmiot po numerze korporacyjnym",
-        "look up a Japanese entity by corporate number"
+        "wyszukaj japońską firmę po nazwie w rejestrze NTA"
       ],
       "metadata": {
         "auth": "darmowy klucz",
@@ -1481,7 +1482,7 @@
         "description": "The official Corporate Number (Houjin Bangou) register of all Japanese entities, run by the National Tax Agency (NTA). Requires a free application ID.",
         "institution": "NTA (National Tax Agency of Japan)",
         "representativeQueries": [
-          "wyszukaj japońską firmę po nazwie w rejestrze NTA",
+          "look up a Japanese entity by corporate number",
           "search a Japanese company by name in the NTA register"
         ],
         "authLabel": "free key"
@@ -1502,7 +1503,7 @@
       ],
       "representativeQueries": [
         "sprawdź nowozelandzką firmę po numerze NZBN",
-        "check a New Zealand business by NZBN"
+        "wyszukaj podmiot z Nowej Zelandii po nazwie"
       ],
       "metadata": {
         "auth": "darmowy klucz",
@@ -1516,7 +1517,7 @@
         "description": "The official register of all New Zealand businesses (NZBN), run by MBIE. Data by NZBN number. Requires a free API key.",
         "institution": "MBIE (New Zealand)",
         "representativeQueries": [
-          "wyszukaj podmiot z Nowej Zelandii po nazwie",
+          "check a New Zealand business by NZBN",
           "search a New Zealand entity by name"
         ],
         "authLabel": "free key"
@@ -1537,7 +1538,7 @@
       ],
       "representativeQueries": [
         "sprawdź australijską firmę po numerze ABN",
-        "check an Australian business by ABN"
+        "potwierdź status rejestracji kontrahenta z Australii"
       ],
       "metadata": {
         "auth": "darmowy klucz",
@@ -1550,7 +1551,7 @@
         "displayName": "ABN Lookup: Australian business register (ABR)",
         "description": "Australia's official business register (ABN Lookup), part of the Australian Business Register. Data by ABN number. Requires a free identifier (GUID).",
         "representativeQueries": [
-          "potwierdź status rejestracji kontrahenta z Australii",
+          "check an Australian business by ABN",
           "confirm an Australian counterparty's registration status"
         ],
         "authLabel": "free key"
@@ -1562,32 +1563,31 @@
       "type": "application/json",
       "jurisdiction": "NL",
       "url": "https://developers.kvk.nl/",
-      "description": "Oficjalny holenderski rejestr handlowy (Handelsregister), prowadzony przez Izbę Handlową KVK. Dane firm po numerze KVK. Wymaga rejestracji i klucza (środowisko testowe bezpłatne, produkcja płatna za zapytanie).",
+      "description": "Oficjalny holenderski rejestr handlowy (Handelsregister), prowadzony przez Izbę Handlową KVK. Dane firm po numerze KVK. Wymaga rejestracji i klucza (środowisko testowe bezpłatne, produkcja: abonament miesięczny i opłata za zapytanie).",
       "tags": [
         "firmy",
         "rejestr-publiczny",
-        "bezplatne",
         "wymaga-klucza"
       ],
       "representativeQueries": [
         "sprawdź holenderską firmę po numerze KVK",
-        "check a Dutch company by KVK number"
+        "wyszukaj holenderski podmiot w Handelsregister"
       ],
       "metadata": {
-        "auth": "rejestracja",
+        "auth": "rejestracja i abonament",
         "access": "registration",
         "format": "REST/JSON",
         "instytucja": "KVK (Kamer van Koophandel)"
       },
-      "updatedAt": "2026-08-14",
+      "updatedAt": "2026-12-12",
       "en": {
         "displayName": "KVK: Dutch Chamber of Commerce (Trade Register)",
-        "description": "The official Dutch trade register (Handelsregister), run by the KVK Chamber of Commerce. Company data by KVK number. Requires registration and a key (test environment free, production paid per call).",
+        "description": "The official Dutch trade register (Handelsregister), run by the KVK Chamber of Commerce. Company data by KVK number. Requires registration and a key (test environment free, production: monthly subscription plus a fee per query).",
         "representativeQueries": [
-          "wyszukaj holenderski podmiot w Handelsregister",
+          "check a Dutch company by KVK number",
           "search a Dutch entity in the Trade Register"
         ],
-        "authLabel": "registration"
+        "authLabel": "registration and subscription"
       }
     },
     {
@@ -1605,7 +1605,7 @@
       ],
       "representativeQueries": [
         "sprawdź irlandzką spółkę po numerze CRO",
-        "check an Irish company by CRO number"
+        "wyszukaj irlandzką firmę po nazwie"
       ],
       "metadata": {
         "auth": "rejestracja + podpisane warunki",
@@ -1618,7 +1618,7 @@
         "displayName": "CRO: Irish company register (OpenServices)",
         "description": "Ireland's official company register (Companies Registration Office), exposed via CRO OpenServices. Data by company number. Free, but requires registration and a signed copy of the terms of use (scanned and emailed to CRO).",
         "representativeQueries": [
-          "wyszukaj irlandzką firmę po nazwie",
+          "check an Irish company by CRO number",
           "search an Irish company by name"
         ],
         "authLabel": "registration + signed terms"
@@ -1639,7 +1639,7 @@
       ],
       "representativeQueries": [
         "sprawdź duńską firmę po numerze CVR",
-        "check a Danish company by CVR number"
+        "wyszukaj duński podmiot w rejestrze CVR"
       ],
       "metadata": {
         "auth": "rejestracja",
@@ -1653,7 +1653,7 @@
         "description": "Denmark's official Central Business Register (CVR), exposed via the Virk portal. Data by CVR number. Requires free system-access registration (granted by the Danish Business Authority).",
         "institution": "Erhvervsstyrelsen (Denmark)",
         "representativeQueries": [
-          "wyszukaj duński podmiot w rejestrze CVR",
+          "check a Danish company by CVR number",
           "search a Danish entity in the CVR register"
         ],
         "authLabel": "registration"
@@ -1674,7 +1674,7 @@
       ],
       "representativeQueries": [
         "sprawdź szwajcarską firmę po numerze IDE/UID",
-        "check a Swiss company by IDE/UID number"
+        "wyszukaj szwajcarski podmiot po nazwie w Zefix"
       ],
       "metadata": {
         "auth": "na wniosek mailowy (Basic auth)",
@@ -1688,7 +1688,7 @@
         "description": "Switzerland's official central business index (Zefix), linking the cantonal commercial registers. The PublicREST API returns data by IDE/UID number or name. Access on request by email to the Federal Office of Justice (Basic auth).",
         "institution": "Zefix (Switzerland)",
         "representativeQueries": [
-          "wyszukaj szwajcarski podmiot po nazwie w Zefix",
+          "check a Swiss company by IDE/UID number",
           "search a Swiss entity by name in Zefix"
         ],
         "authLabel": "on request by email (Basic auth)"
@@ -1708,7 +1708,7 @@
       ],
       "representativeQueries": [
         "pobierz indyjski zbiór danych po identyfikatorze zasobu",
-        "fetch an Indian dataset by resource identifier"
+        "wyszukaj dane rządu Indii na data.gov.in"
       ],
       "metadata": {
         "auth": "darmowy klucz",
@@ -1722,7 +1722,7 @@
         "description": "India's official open-data portal (Open Government Data Platform India). Thousands of datasets from ministries and agencies. Requires a free API key.",
         "institution": "Government of India",
         "representativeQueries": [
-          "wyszukaj dane rządu Indii na data.gov.in",
+          "fetch an Indian dataset by resource identifier",
           "search Indian Government data on data.gov.in"
         ],
         "authLabel": "free key"
@@ -1742,7 +1742,7 @@
       ],
       "representativeQueries": [
         "pobierz koreański zbiór danych publicznych po kluczu usługi",
-        "fetch a Korean public dataset by service key"
+        "wyszukaj usługę API na data.go.kr"
       ],
       "metadata": {
         "auth": "darmowy klucz",
@@ -1756,7 +1756,7 @@
         "description": "South Korea's official public data portal. Thousands of APIs and datasets from public institutions. Requires a free key, granted per service after registration.",
         "institution": "Government of South Korea",
         "representativeQueries": [
-          "wyszukaj usługę API na data.go.kr",
+          "fetch a Korean public dataset by service key",
           "search an API service on data.go.kr"
         ],
         "authLabel": "free key"
@@ -1776,7 +1776,7 @@
       ],
       "representativeQueries": [
         "pobierz dane demograficzne USA z Census Bureau",
-        "fetch U.S. demographic data from the Census Bureau"
+        "sprawdź statystyki ekonomiczne USA po obszarze"
       ],
       "metadata": {
         "auth": "darmowy klucz",
@@ -1789,7 +1789,7 @@
         "displayName": "US Census Bureau: U.S. statistics",
         "description": "The U.S. Census Bureau, the American equivalent of Poland's GUS. Its REST API exposes U.S. demographic and economic data (the census, ACS, business data). Requires a free API key.",
         "representativeQueries": [
-          "sprawdź statystyki ekonomiczne USA po obszarze",
+          "fetch U.S. demographic data from the Census Bureau",
           "look up U.S. economic statistics by area"
         ],
         "authLabel": "free key"
@@ -1810,7 +1810,7 @@
       ],
       "representativeQueries": [
         "pobierz dzienny wykaz BORME z wpisami hiszpańskich spółek",
-        "get the daily BORME gazette of Spanish company events"
+        "śledź zmiany kapitału i władz spółek w hiszpańskim rejestrze handlowym"
       ],
       "metadata": {
         "auth": "brak",
@@ -1824,7 +1824,7 @@
         "description": "The Boletín Oficial del Registro Mercantil (BORME) is the official gazette of the Spanish commercial register, published by the BOE agency. The open-data API returns daily lists of registry events: company incorporations, capital changes, appointments and dissolutions. No key required.",
         "institution": "Agencia Estatal BOE (Spain)",
         "representativeQueries": [
-          "śledź zmiany kapitału i władz spółek w hiszpańskim rejestrze handlowym",
+          "get the daily BORME gazette of Spanish company events",
           "track Spanish company capital and board changes from the commercial register"
         ]
       }
@@ -1844,7 +1844,7 @@
       ],
       "representativeQueries": [
         "sprawdź słowacką firmę po numerze IČO",
-        "look up a Slovak company by IČO number"
+        "wyszukaj słowacki podmiot po nazwie w RPO"
       ],
       "metadata": {
         "auth": "brak",
@@ -1858,7 +1858,7 @@
         "description": "The Register právnických osôb (RPO) is Slovakia's official register of legal entities, maintained by the Statistical Office of the Slovak Republic. The public API returns a company's data by IČO number or name: name (with change history), address, legal form, statutory bodies and status. No key required.",
         "institution": "Štatistický úrad SR (Slovakia)",
         "representativeQueries": [
-          "wyszukaj słowacki podmiot po nazwie w RPO",
+          "look up a Slovak company by IČO number",
           "search a Slovak legal entity by name in RPO"
         ]
       }
@@ -1878,7 +1878,7 @@
       ],
       "representativeQueries": [
         "sprawdź litewską firmę po kodzie podmiotu (ja_kodas)",
-        "look up a Lithuanian company by entity code (ja_kodas)"
+        "przefiltruj litewskie podmioty po formie prawnej lub dacie rejestracji"
       ],
       "metadata": {
         "auth": "brak",
@@ -1892,7 +1892,7 @@
         "description": "The Juridinių asmenų registras (JAR) is Lithuania's register of legal entities, maintained by Registrų centras and served through the national open-data portal data.gov.lt (Spinta API). It returns an entity's data by code (ja_kodas): name, address, registration date, legal form and status. No key required.",
         "institution": "Registrų centras (Lithuania)",
         "representativeQueries": [
-          "przefiltruj litewskie podmioty po formie prawnej lub dacie rejestracji",
+          "look up a Lithuanian company by entity code (ja_kodas)",
           "filter Lithuanian entities by legal form or registration date"
         ]
       }
@@ -1912,7 +1912,7 @@
       ],
       "representativeQueries": [
         "pobierz szereg czasowy PKB USA (GDPC1) z FRED",
-        "fetch the US GDP time series (GDPC1) from FRED"
+        "sprawdź inflację CPI USA (CPIAUCSL) w FRED"
       ],
       "metadata": {
         "auth": "darmowy klucz",
@@ -1925,7 +1925,7 @@
         "displayName": "FRED: Federal Reserve economic data (St. Louis)",
         "description": "FRED (Federal Reserve Economic Data): a Federal Reserve Bank of St. Louis service with hundreds of thousands of US and global economic time series. REST API in JSON; requires a free key.",
         "representativeQueries": [
-          "sprawdź inflację CPI USA (CPIAUCSL) w FRED",
+          "fetch the US GDP time series (GDPC1) from FRED",
           "look up US CPI inflation (CPIAUCSL) in FRED"
         ],
         "authLabel": "free key"
@@ -1937,33 +1937,32 @@
       "type": "application/json",
       "jurisdiction": "SI",
       "url": "https://www.ajpes.si/",
-      "description": "Słoweński rejestr firm PRS (Poslovni register Slovenije) prowadzony przez AJPES. Publiczne API REST (dokumentacja Swagger) zwraca dane podmiotu po numerze rejestrowym lub nazwie. Wymaga bezpłatnej rejestracji.",
+      "description": "Słoweński rejestr firm PRS (Poslovni register Slovenije) prowadzony przez AJPES. API REST (dokumentacja Swagger) zwraca dane podmiotu po numerze rejestrowym lub nazwie. Wymaga konta AJPES i płatnego pakietu zapytań.",
       "tags": [
         "firmy",
         "rejestr-publiczny",
-        "bezplatne",
         "wymaga-klucza"
       ],
       "representativeQueries": [
         "wyszukaj słoweńską firmę w rejestrze PRS (AJPES)",
-        "search a Slovenian company in the PRS register (AJPES)"
+        "pobierz dane podmiotu po matična številka w AJPES"
       ],
       "metadata": {
-        "auth": "rejestracja",
+        "auth": "konto i płatny pakiet",
         "access": "registration",
         "format": "REST/JSON",
         "instytucja": "AJPES (Słowenia)"
       },
-      "updatedAt": "2026-08-24",
+      "updatedAt": "2026-12-12",
       "en": {
         "displayName": "AJPES PRS: Slovenian business register",
-        "description": "Slovenia's PRS business register (Poslovni register Slovenije), maintained by AJPES. The public REST API (Swagger docs) returns entity data by registration number or name. Requires free registration.",
+        "description": "Slovenia's PRS business register (Poslovni register Slovenije), maintained by AJPES. The REST API (Swagger docs) returns entity data by registration number or name. Requires an AJPES account and a paid query package.",
         "institution": "AJPES (Slovenia)",
         "representativeQueries": [
-          "pobierz dane podmiotu po matična številka w AJPES",
+          "search a Slovenian company in the PRS register (AJPES)",
           "get an entity's data by matična številka in AJPES"
         ],
-        "authLabel": "registration"
+        "authLabel": "account and paid package"
       }
     },
     {
@@ -1982,7 +1981,7 @@
       ],
       "representativeQueries": [
         "pobierz zbiorczy zrzut ukraińskiego rejestru firm (EDR) z data.gov.ua",
-        "download the Ukrainian company register (EDR) bulk dataset from data.gov.ua"
+        "sprawdź metadane i pliki zbioru EDR przez API CKAN"
       ],
       "metadata": {
         "auth": "brak",
@@ -1996,7 +1995,7 @@
         "description": "Ukraine's Unified State Register (EDR) of legal entities and entrepreneurs, maintained by the Ministry of Justice and served keyless via data.gov.ua (CKAN) as periodic bulk XML dumps.",
         "institution": "Ministry of Justice (Ukraine)",
         "representativeQueries": [
-          "sprawdź metadane i pliki zbioru EDR przez API CKAN",
+          "download the Ukrainian company register (EDR) bulk dataset from data.gov.ua",
           "get EDR dataset metadata and files via the CKAN API"
         ]
       }
@@ -2016,7 +2015,7 @@
       ],
       "representativeQueries": [
         "sprawdź szwedzką firmę po numerze organizacyjnym w Bolagsverket",
-        "look up a Swedish company by organization number in Bolagsverket"
+        "pobierz sprawozdania finansowe i kody SNI szwedzkiej firmy"
       ],
       "metadata": {
         "auth": "OAuth2",
@@ -2030,7 +2029,7 @@
         "description": "Bolagsverket is Sweden's companies registration office. Its free 'Värdefulla datamängder' (Valuable Datasets) API exposes company information: organization number, name, activity codes (SNI), legal form and annual reports, plus data from Statistics Sweden (SCB). REST/JSON, OAuth2 authorization, no agreement required.",
         "institution": "Bolagsverket (Sweden)",
         "representativeQueries": [
-          "pobierz sprawozdania finansowe i kody SNI szwedzkiej firmy",
+          "look up a Swedish company by organization number in Bolagsverket",
           "fetch a Swedish company's annual reports and SNI codes"
         ],
         "authLabel": "OAuth2"
@@ -2628,7 +2627,8 @@
         "representativeQueries": [
           "a country's goods exports in 2023 by HS commodity code",
           "import value of a given commodity group between two countries"
-        ]
+        ],
+        "authLabel": "no key (preview tier; full API needs a free key)"
       }
     },
     {
@@ -2704,7 +2704,7 @@
       "type": "application/xml",
       "jurisdiction": "AU",
       "url": "https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis",
-      "description": "Oficjalne REST API Australijskiego Biura Statystycznego (ABS) w standardzie SDMX. Dane gospodarcze, spoleczne i spisowe w formatach SDMX-ML, JSON i CSV. Bez klucza.",
+      "description": "Oficjalne REST API Australijskiego Biura Statystycznego (ABS) w standardzie SDMX. Dane gospodarcze, społeczne i spisowe w formatach SDMX-ML, JSON i CSV. Bez klucza.",
       "tags": [
         "dane-statystyczne",
         "otwarte-dane",
@@ -2712,8 +2712,8 @@
         "bez-klucza"
       ],
       "representativeQueries": [
-        "pobierz australijski wskaznik cen konsumpcyjnych (CPI) od 2020 roku",
-        "jakie przeplywy danych (dataflows) udostepnia agencja ABS"
+        "pobierz australijski wskaźnik cen konsumpcyjnych (CPI) od 2020 roku",
+        "jakie przepływy danych (dataflows) udostępnia agencja ABS"
       ],
       "metadata": {
         "auth": "brak",
@@ -2721,7 +2721,7 @@
         "format": "SDMX-ML / JSON / CSV",
         "instytucja": "Australijskie Biuro Statystyczne (ABS)"
       },
-      "updatedAt": "2026-09-09",
+      "updatedAt": "2026-12-12",
       "en": {
         "displayName": "ABS Data API, Australian Bureau of Statistics (SDMX)",
         "description": "Official SDMX-compliant REST API of the Australian Bureau of Statistics (ABS). Economic, social and Census data as SDMX-ML, JSON and CSV. No key required.",
@@ -2858,7 +2858,7 @@
         "format": "REST/JSON",
         "instytucja": "Ministerstwo Statystyki i Realizacji Programów (MoSPI), Rząd Indii"
       },
-      "updatedAt": "2026-09-09",
+      "updatedAt": "2026-12-12",
       "en": {
         "displayName": "eSankhyiki (MoSPI): India statistics",
         "description": "Official REST API of India's economic statistics (MoSPI eSankhyiki): Wholesale Price Index (WPI) and other macro series as JSON. No key required; server-side only.",
