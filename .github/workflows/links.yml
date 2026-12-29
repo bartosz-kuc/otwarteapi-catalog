@@ -27,10 +27,22 @@ jobs:
         with:
           args: "--no-progress --max-retries 3 --timeout 30 --accept 200,202,206,301,302,307,403,405,429 README.md ai-catalog.json"
           fail: false
-      - name: Create issue on broken links
+      # One open report at a time: update it if it exists, create it if not, close it once every link passes again.
+      - name: Find the open link report
+        id: report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "number=$(gh issue list --repo "$GITHUB_REPOSITORY" --label links --state open --json number --jq '.[0].number // empty')" >> "$GITHUB_OUTPUT"
+      - name: Create or update the link report
         if: steps.lychee.outputs.exit_code != 0
         uses: peter-evans/create-issue-from-file@v6
         with:
-          title: "Link checker — broken catalog links found"
+          title: "Link checker: broken catalog links found"
           content-filepath: ./lychee/out.md
           labels: automated, links
+          issue-number: ${{ steps.report.outputs.number }}
+      - name: Close the link report when every link passes
+        if: steps.lychee.outputs.exit_code == 0 && steps.report.outputs.number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue close "${{ steps.report.outputs.number }}" --repo "$GITHUB_REPOSITORY" --comment "All catalog links pass again."
