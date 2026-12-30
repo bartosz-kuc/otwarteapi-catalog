@@ -114,7 +114,7 @@
     },
     {
       "identifier": "urn:air:otwarteapi.pl:api:ceidg",
-      "displayName": "CEIDG: Hurtownia Danych (API v2)",
+      "displayName": "CEIDG: Hurtownia Danych (API v3)",
       "type": "application/json",
       "jurisdiction": "PL",
       "url": "https://dane.biznes.gov.pl/",
@@ -132,9 +132,9 @@
         "access": "registration",
         "format": "REST/JSON"
       },
-      "updatedAt": "2026-07-18",
+      "updatedAt": "2026-12-29",
       "en": {
-        "displayName": "CEIDG: Data Warehouse (API v2)",
+        "displayName": "CEIDG: Data Warehouse (API v3)",
         "description": "Data on Polish sole proprietorships from CEIDG and Biznes.gov.pl. Requires free registration and a JWT key sent by email.",
         "representativeQueries": [
           "check if a sole proprietorship with this tax ID is active in CEIDG"
@@ -1442,7 +1442,7 @@
         "format": "REST/JSON",
         "instytucja": "METI (gBizINFO)"
       },
-      "updatedAt": "2026-08-14",
+      "updatedAt": "2026-12-29",
       "en": {
         "displayName": "gBizINFO: Japanese corporate information",
         "description": "A government register of Japanese corporate information (gBizINFO), run by METI. Data linked to the corporate number. Requires a free token.",
